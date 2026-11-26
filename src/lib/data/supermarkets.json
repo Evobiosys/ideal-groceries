@@ -1,0 +1,671 @@
+[
+  {
+    "id": "billa",
+    "name": "Billa",
+    "ownerGroup": "REWE Group",
+    "url": "https://www.billa.at/",
+    "summary": "Austria's largest supermarket brand, operated by REWE International as part of Germany's REWE Group. Home delivery from the Billa online shop ended in February 2026; click and collect remains available.",
+    "ratings": [
+      {
+        "criterionId": "ownership",
+        "score": 25,
+        "confidence": 0.75,
+        "note": "Billa is wholly owned by REWE International Beteiligungs GmbH, itself part of Germany's REWE Group, one of roughly 4,000 REWE International stores across Austria and Central/Southeast Europe rather than an independent or locally rooted business. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Handelsverband",
+            "year": 2026,
+            "tier": "B",
+            "url": "https://www.handelsverband.at/mitglieder/unsere-mitglieder/detail/rewe-international-ag/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "production",
+        "score": 40,
+        "confidence": 0.6,
+        "note": "REWE's Ja! Natürlich organic private label, launched 1994, has grown to roughly 1,000 products sourced about 80% domestically from some 7,000 partner organic farms, but this remains a defined slice of a store built mostly around conventional branded groceries. No publish or last-updated date is shown on the Wikipedia source; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Wikipedia (de)",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://de.wikipedia.org/wiki/Ja!_Nat%C3%BCrlich",
+            "accessed": 2026
+          },
+          {
+            "publisher": "REWE Group Newsroom",
+            "year": 2021,
+            "tier": "A",
+            "url": "https://rewe-group.at/en/newsroom/2021/02/billa-bio-billa-bringt-neue-bio-eigenmarke-ins-regal"
+          }
+        ]
+      },
+      {
+        "criterionId": "climate",
+        "score": 48,
+        "confidence": 0.55,
+        "note": "REWE Group Austria targets net-zero by 2050 and a 60% emissions cut by 2030 versus a 2005 baseline, and reported a 6% operational cut in 2024 with 420 photovoltaic installations by end of 2025; genuine but incremental progress against a large conventional logistics and refrigeration footprint.",
+        "sources": [
+          {
+            "publisher": "REWE Group in Österreich, Nachhaltigkeitsbericht 2025",
+            "year": 2025,
+            "tier": "A",
+            "url": "https://rewe-group.at/de/nachhaltigkeit/nachhaltigkeitsbericht-2025"
+          }
+        ]
+      },
+      {
+        "criterionId": "employees",
+        "score": 68,
+        "confidence": 0.65,
+        "note": "Billa apprentices earned a gross 1,320 euro monthly wage from September 2025, about 320 euros above the collectively bargained retail-sector apprentice rate, with internal exam-preparation courses and simulation exams; REWE Group runs training in 25 professions for roughly 2,000 apprentices across its Austrian brands.",
+        "sources": [
+          {
+            "publisher": "meinbezirk.at",
+            "year": 2025,
+            "tier": "B",
+            "url": "https://www.meinbezirk.at/c-wirtschaft/hoeheres-lehrlingseinkommen-bei-billa-billa-plus-und-penny_a7533913"
+          }
+        ]
+      },
+      {
+        "criterionId": "regenerative",
+        "score": 35,
+        "confidence": 0.5,
+        "note": "In 2025 Ja! Natürlich expanded its pasture-based organic beef programs (Bio-WeideJUNGrind, newly supplemented with Bio-WeideGENUSSrind), with cattle on grassland-based feed and no tethering, contributing to biodiversity on domestic organic land; this is an organic-plus pasture program, not an independently certified regenerative-agriculture scheme, and covers a narrow product line.",
+        "sources": [
+          {
+            "publisher": "REWE Group Newsroom",
+            "year": 2025,
+            "tier": "A",
+            "url": "https://rewe-group.at/en/newsroom/2025/06/ja-natuerlich-sets-new-standards-for-organic-beef"
+          }
+        ]
+      },
+      {
+        "criterionId": "reuse",
+        "score": 32,
+        "confidence": 0.5,
+        "note": "Billa participates in Austria's mandatory single-use deposit-return system (25-cent deposit on plastic bottles and cans, in force since January 2025, with a 90% collection target by 2027); this is a legal requirement applying across the sector, and no distinct Billa-led reuse program beyond it was found. No publish or last-updated date is shown on these pages; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "GLOBAL 2000",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.global2000.at/mehrweg-pfand",
+            "accessed": 2026
+          },
+          {
+            "publisher": "BILLA",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.billa.at/unsere-maerkte/services-in-den-maerkten/pfand",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "regional",
+        "score": 38,
+        "confidence": 0.45,
+        "note": "Some Austrian-origin and regional lines are stocked, but as a national chain of roughly 4,000 REWE International stores the bulk of the range is not regionally sourced or marketed as such. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "BILLA Online Shop",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://shop.billa.at/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "natural",
+        "score": 55,
+        "confidence": 0.55,
+        "note": "Ja! Natürlich sets standards above the legal EU organic minimum (no tethering, year-round pasture access, grassland-based feed) and has been 100% palm-oil-free since February 2018, but this covers only about 1,000 of the full store's tens of thousands of SKUs. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Wikipedia (de)",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://de.wikipedia.org/wiki/Ja!_Nat%C3%BCrlich",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "price",
+        "score": 42,
+        "confidence": 0.6,
+        "note": "As a mainstream Austrian supermarket chain, Billa sits in the mid-to-premium price band: the AK Preismonitor found conventional supermarkets on average 10.1% more expensive than discounters in March 2026, and separate AK monitoring found branded groceries in Austria, sold through chains like Billa, priced well above identical German products.",
+        "sources": [
+          {
+            "publisher": "5min.at",
+            "year": 2026,
+            "tier": "B",
+            "url": "https://www.5min.at/oesterreich/5202603251000/ak-preismonitor-aufatmen-im-supermarkt-von-wegen/"
+          },
+          {
+            "publisher": "Arbeiterkammer",
+            "year": 2024,
+            "tier": "A",
+            "url": "https://www.arbeiterkammer.at/marken-lebensmittel"
+          }
+        ]
+      }
+    ],
+    "regenerativeAnalysis": "Billa sits far from the regenerative ideal because it is one node in a roughly 4,000-store REWE International network answerable to a German parent group, not a locally rooted enterprise able to redirect profit or land-use decisions toward regeneration. Its Ja! Natürlich brand does real work above the EU organic floor, including pasture-based, tethering-free beef programs expanded in 2025, but that brand still covers only a fraction of a store built mostly around conventional, non-regional, and non-seasonal branded goods. Packaging and reuse improvements at Billa track Austria's 2025 mandatory deposit-return law rather than a distinctive chain-led reuse program, and its apprentice pay sits above the collective-agreement floor without matching the strongest offers in the sector. Employees are treated reasonably by national retail standards, but neither the ownership structure nor the bulk of the assortment moves meaningfully toward the regenerative, family-or-commons-rooted ideal this tool scores against.",
+    "gapToIdeal": [
+      {
+        "criterionId": "ownership",
+        "gap": "Billa is wholly owned by Germany's REWE Group rather than being a small, family, or commons-rooted enterprise, the widest single gap from the ideal's ownership criterion."
+      },
+      {
+        "criterionId": "regenerative",
+        "gap": "Ja! Natürlich's organic and pasture-beef programs cover only a slice of the store, so regenerative practice is far from the whole-assortment norm the ideal expects."
+      },
+      {
+        "criterionId": "reuse",
+        "gap": "Reuse and packaging improvements track Austria's 2025 legal deposit mandate rather than a distinctive Billa-led reduction program, leaving this criterion mostly unaddressed by choice."
+      }
+    ]
+  },
+  {
+    "id": "spar",
+    "name": "Spar",
+    "ownerGroup": "Spar Österreich (100% Austrian family ownership)",
+    "url": "https://www.spar.at/",
+    "summary": "Austria's largest fully Austrian-owned supermarket group, spanning Spar, Eurospar, Interspar, Spar express and Hervis. Its grocery click-and-collect service ended in December 2025.",
+    "ratings": [
+      {
+        "criterionId": "ownership",
+        "score": 48,
+        "confidence": 0.7,
+        "note": "Spar Österreich Gruppe is 100% Austrian family-owned, with ten founding families holding 93% of shares (largest stakes: H+L Drexel GmbH 33.5%, PLW Vermogensverwaltungs GmbH/Poppmeier 30%, Andreas Hofer KG mbH/Reisch 29.5%); genuinely family-controlled and not foreign-owned, but a large multi-format group with 18.6 billion euros in 2022 gross sales across more than 1,300 stores, far larger than a small or commons-rooted enterprise.",
+        "sources": [
+          {
+            "publisher": "trend.at",
+            "year": 2023,
+            "tier": "B",
+            "url": "https://www.trend.at/unternehmensprofile/spar-oesterreich-gruppe"
+          }
+        ]
+      },
+      {
+        "criterionId": "production",
+        "score": 44,
+        "confidence": 0.55,
+        "note": "Spar Natur*pur, Austria's most-purchased organic private label since its 1995 launch, comprises roughly 1,300 products from more than 7,000 partner organic farms with a preference for regionally anchored Austrian growers; this is a large organic program by Austrian standards but still a defined slice of Spar's full grocery range. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "SPAR Österreich (Presse-Center)",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://presse.spar.at/news-spar-naturpur-zum-25-jahre-jubilaeum-die-neue-bio-marke-nr1-in-oesterreich?id=107305&menueid=123&tab=4&l=deutsch",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "climate",
+        "score": 50,
+        "confidence": 0.4,
+        "note": "Spar states a target of halving absolute greenhouse-gas emissions by 2030 and cutting them 80% by 2050, with an ISO 50001 energy-management system and voluntary sustainability reporting since 2013, now aligned to the European Sustainability Reporting Standards from the 2024 reporting year; these figures are self-reported by Spar and could not be independently verified against a full published report during this research. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "SPAR Österreich",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.spar.at/nachhaltigkeit/nachhaltigkeitsbericht",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "employees",
+        "score": 70,
+        "confidence": 0.6,
+        "note": "Spar overpays the statutory apprentice wage relative to the collective agreement, offers around 900 apprenticeships a year across more than 20 trades, pays apprenticeship premiums worth over 6,700 euros, and guarantees full-time employment with an increased starting salary after successful completion; staff also receive a 5% annual loyalty bonus on their own purchases.",
+        "sources": [
+          {
+            "publisher": "meinbezirk.at",
+            "year": 2026,
+            "tier": "B",
+            "url": "https://www.meinbezirk.at/st-poelten/c-lokales/spar-bietet-starke-ausbildung-mit-perspektive-in-niederoesterreich_a7998451"
+          }
+        ]
+      },
+      {
+        "criterionId": "regenerative",
+        "score": 28,
+        "confidence": 0.45,
+        "note": "No certified regenerative-agriculture program was found for Spar Natur*pur or Spar's wider range; the brand is EU-organic-certified and preferentially regional but was not found to make any regenerative-specific claim (soil-carbon, rotational grazing) beyond organic standards. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "bewusstkaufen.at",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.bewusstkaufen.at/label-kompass/spar-natur-pur/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "reuse",
+        "score": 34,
+        "confidence": 0.4,
+        "note": "Spar frames its packaging work under a general 'avoid, reduce, recycle' banner and offers reusable produce nets, but no measurable chain-specific reuse target or figure comparable to a competitor's published program was found; Spar also participates in the same legally mandated 2025 single-use deposit system as the rest of the sector. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "SPAR Österreich",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.spar.at/nachhaltigkeit/produkte/verpackungen",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "regional",
+        "score": 55,
+        "confidence": 0.5,
+        "note": "Spar runs a dedicated regional-sourcing theme ('naheliegendes bei Spar') and Natur*pur preferentially sources from regionally anchored Austrian organic farms, a stronger stated regional emphasis than Billa's, though not independently quantified as a share of total sales. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "SPAR Österreich",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.spar.at/themenwelten/naheliegendes-bei-spar",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "natural",
+        "score": 52,
+        "confidence": 0.5,
+        "note": "Spar Natur*pur excludes genetic engineering, chemically synthetic pesticides and artificial colorants and preservatives under state-authorized independent control, but as with the other chains' organic lines this covers a defined slice of the total range, not the whole store. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "bewusstkaufen.at",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.bewusstkaufen.at/label-kompass/spar-natur-pur/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "price",
+        "score": 38,
+        "confidence": 0.6,
+        "note": "As a supermarket chain rather than a discounter, Spar sits in the same higher price band as Billa: the AK Preismonitor found conventional supermarkets on average 10.1% more expensive than discounters like Hofer in March 2026, and separate AK monitoring found branded groceries in Austria, sold through chains like Spar, priced well above identical German products.",
+        "sources": [
+          {
+            "publisher": "5min.at",
+            "year": 2026,
+            "tier": "B",
+            "url": "https://www.5min.at/oesterreich/5202603251000/ak-preismonitor-aufatmen-im-supermarkt-von-wegen/"
+          },
+          {
+            "publisher": "Arbeiterkammer",
+            "year": 2024,
+            "tier": "A",
+            "url": "https://www.arbeiterkammer.at/marken-lebensmittel"
+          }
+        ]
+      }
+    ],
+    "regenerativeAnalysis": "Spar comes closer to the ownership ideal than Billa or Hofer because it remains a fully Austrian, family-controlled group rather than a foreign-owned subsidiary or family-foundation conglomerate, even though ten founding families running an 18.6-billion-euro, multi-format retail group is still far larger than the small enterprises the ideal favors most. Its Spar Natur*pur brand is Austria's most-bought organic label and draws on more than 7,000 partner organic farms with a preference for regionally anchored ones, but like its competitors it represents a defined slice of the full assortment rather than a store-wide regenerative standard, and no distinct regenerative-agriculture claim beyond organic status was found for it. Spar publishes emissions-reduction targets and apprentice pay well above the collective agreement with a guaranteed post-apprenticeship job, both genuine strengths, but its packaging and reuse initiatives are framed as general avoid-reduce-recycle principles rather than measurable, chain-specific reuse commitments. Overall Spar sits mid-pack: better on ownership and organic breadth than the two multinational chains, but still a conventional supermarket business rather than a regenerative one.",
+    "gapToIdeal": [
+      {
+        "criterionId": "regenerative",
+        "gap": "No certified regenerative-agriculture program beyond organic sourcing was found for Spar Natur*pur, so the brand stops short of the ideal's regenerative standard."
+      },
+      {
+        "criterionId": "reuse",
+        "gap": "Spar's packaging language stays at the level of general avoid-reduce-recycle principles without a measurable chain-specific reuse target."
+      },
+      {
+        "criterionId": "ownership",
+        "gap": "Even as a fully Austrian family business, Spar's scale (18.6 billion euros in group revenue, over 1,300 stores) is far larger than the small family or commons enterprises the ideal rewards most highly."
+      }
+    ]
+  },
+  {
+    "id": "stroeck",
+    "name": "Ströck",
+    "ownerGroup": "Ströck-Brot GmbH (independent Vienna family business)",
+    "url": "https://stroeck.at/",
+    "summary": "A Vienna family bakery founded in 1970 by Johann Ströck, now run by the second and third generation with about 80 branches across greater Vienna. Sells bread, pastries and a small adjacent grocery range rather than a full supermarket assortment.",
+    "ratings": [
+      {
+        "criterionId": "ownership",
+        "score": 85,
+        "confidence": 0.7,
+        "note": "Ströck-Brot has stayed a family business since Johann Ströck founded it in Vienna-Donaustadt in 1970; his sons Gerhard and Robert took over from 1977, and the third generation is now involved, with roughly 80 branches concentrated in greater Vienna and around 1,400 employees, a genuinely small, locally rooted enterprise rather than a national or multinational chain. No publish or last-updated date is shown on the Wien Geschichte Wiki source; year reflects this research's access date (2026), not a confirmed publish date. The Wiener Zeitung feature is from 2005, more than 10 years old; ownership structure and branch/employee counts are treated as broadly still accurate given the family's continuous, publicly reaffirmed control, but confidence is lowered to reflect the age of the source's specific figures.",
+        "sources": [
+          {
+            "publisher": "Wien Geschichte Wiki",
+            "year": 2026,
+            "tier": "A",
+            "url": "https://www.geschichtewiki.wien.gv.at/Johann_Str%C3%B6ck",
+            "accessed": 2026
+          },
+          {
+            "publisher": "Wiener Zeitung",
+            "year": 2005,
+            "tier": "B",
+            "url": "https://www.wienerzeitung.at/h/fur-uns-gibts-die-firma-und-die-familie"
+          }
+        ]
+      },
+      {
+        "criterionId": "production",
+        "score": 60,
+        "confidence": 0.4,
+        "note": "Ströck has baked in certified organic quality since 1994 and states that about 70% of the flour it processes company-wide is organic-grade, made without synthetic pesticides or fertilizers, though the remaining 30% and much of the packaged grocery-adjacent range is conventional. This is a self-reported figure on Ströck's own site; no independent audit or third-party certification body corroborating the specific 70% organic-flour share was found, so both score and confidence are held back accordingly. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Bäckerei Ströck",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://stroeck.at/nachhaltigkeit/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "climate",
+        "score": 65,
+        "confidence": 0.45,
+        "note": "Ströck runs on 100% green electricity and, per its own account, became the first Austrian bakery inside a renewable-energy community, using photovoltaic power to supply its central bakeries (Backstuben) and branches; no independently published carbon-footprint figure or reduction target was found for its ovens or delivery fleet. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Bäckerei Ströck",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://stroeck.at/nachhaltigkeit/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "employees",
+        "score": 78,
+        "confidence": 0.55,
+        "note": "Ströck describes itself as a top training employer; since 2007 it has run a 'Lehrlingswoche' in which apprentices manage a full, busy branch for a week, and since 2012 a Barista-Akademie trains staff as coffee specialists, on top of long multi-generational employee tenure noted in press coverage of the family. No publish or last-updated date is shown on the stroeck.at pages; year reflects this research's access date (2026), not a confirmed publish date. The Wiener Zeitung feature corroborating the family-employment culture is from 2005, more than 10 years old, so confidence is lowered accordingly.",
+        "sources": [
+          {
+            "publisher": "Bäckerei Ströck",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://stroeck.at/ueber-uns/",
+            "accessed": 2026
+          },
+          {
+            "publisher": "Wiener Zeitung",
+            "year": 2005,
+            "tier": "B",
+            "url": "https://www.wienerzeitung.at/h/fur-uns-gibts-die-firma-und-die-familie"
+          }
+        ]
+      },
+      {
+        "criterionId": "regenerative",
+        "score": 42,
+        "confidence": 0.4,
+        "note": "Ströck sources its flour 100% from Austria through long-term regional grower partnerships under a 'proximity is more sustainable' framing, but no certified regenerative-agriculture program (soil-carbon building, cover-cropping) for its grain supply was found beyond organic certification and long-standing supplier relationships. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Bäckerei Ströck",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://stroeck.at/neuigkeiten/mehl_aus_oesterreich-kein_insektenmehl/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "reuse",
+        "score": 55,
+        "confidence": 0.4,
+        "note": "Ströck sells a 'Bio-Wiederweckerl' reusable-jar product line under 'Wieder' (reuse) branding, and bread and pastries default to paper bags rather than the plastic packaging common in a full grocery aisle, though no chain-wide, quantified reuse or waste-reduction target was found. No publish or last-updated date is shown on this product listing; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "gurkerl.at",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.gurkerl.at/36131-stroeck-bio-wiederweckerl",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "regional",
+        "score": 80,
+        "confidence": 0.6,
+        "note": "Ströck sources its flour 100% from Austria through long-term regional partner farms, and its roughly 80 branches are concentrated in and around Vienna, making it the most regionally concentrated of the four chains researched here by a wide margin. The 100%-Austrian-flour claim is not merely self-reported: pressetext.com reported on June 2, 2010 that Ströck's flour origin is independently certified by SGS Austria Controll-Co, a third-party inspection body, giving this claim stronger corroboration than the equivalent Billa, Spar or Hofer regional claims. That certification report is itself more than 10 years old, however, and no fresher independent audit was found, so score and confidence are held below the self-reported maximum rather than raised further, and the branch-concentration portion of this rating remains self-reported. No publish or last-updated date is shown on Ströck's own current page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Bäckerei Ströck",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://stroeck.at/neuigkeiten/mehl_aus_oesterreich-kein_insektenmehl/",
+            "accessed": 2026
+          },
+          {
+            "publisher": "pressetext.com (SGS Austria Controll-Co certification reported)",
+            "year": 2010,
+            "tier": "B",
+            "url": "https://www.pressetext.com/news/stroeck-baeckt-ausschliesslich-mit-oesterreichischem-getreide.html"
+          }
+        ]
+      },
+      {
+        "criterionId": "natural",
+        "score": 68,
+        "confidence": 0.5,
+        "note": "Organic lines avoid synthetic pesticides and fertilizers, and Ströck states it avoids continuous-run ovens and baking accelerants (Backmittel) across its range, giving dough the time to ferment traditionally; only about 70% of processed flour is organic-grade, so the natural-ingredient claim is strongest for the organic portion of the range. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Bäckerei Ströck",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://stroeck.at/nachhaltigkeit/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "price",
+        "score": 30,
+        "confidence": 0.35,
+        "note": "Ströck is positioned and sold as a specialty artisan bakery, including through Interspar's 'lokale Produzenten' marketplace listing for local, higher-end suppliers; no independently published price comparison against ordinary supermarket bread was found, so this score is a low-confidence estimate based on positioning rather than a measured figure. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "INTERSPAR",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.interspar.at/marktplatz/lokale-produzenten/baeckerei-stroeck",
+            "accessed": 2026
+          }
+        ]
+      }
+    ],
+    "regenerativeAnalysis": "Ströck comes closest of the four to the ideal on ownership and regional sourcing: it remains a Vienna-based family bakery three generations deep, with around 80 branches concentrated in and around the city and flour sourced 100% from long-term Austrian grower partnerships, a genuinely regional and small-enterprise profile rather than a multinational one. Its organic commitment, baking in certified organic quality since 1994 with about 70% of processed flour organic-grade, and its traditional slow-fermentation process without baking accelerants align with the ideal's preference for natural, non-industrial production, and its apprenticeship program, including a since-2007 scheme where trainees run a full branch for a week, exceeds a typical retail training offer. Ströck is not a full grocery chain, though, so this scoring only reflects what it does sell: bread, pastries and a small grocery-adjacent range, meaning criteria like broad produce sourcing or a full cold-chain climate program do not apply to it the way they do to Billa, Spar or Hofer. Its climate profile benefits from renewable electricity and an on-site solar energy community, but no published regenerative-agriculture certification for its grain supply, nor an independent price comparison against supermarket bread, was found, leaving genuine gaps even for this closest-to-ideal chain.",
+    "gapToIdeal": [
+      {
+        "criterionId": "regenerative",
+        "gap": "No certified regenerative-agriculture program for Ströck's Austrian grain supply was found beyond organic status and long-term grower relationships."
+      },
+      {
+        "criterionId": "price",
+        "gap": "Ströck is positioned and sold as a premium specialty bakery, and no independent price comparison against ordinary supermarket bread was found to confirm how large that premium is."
+      },
+      {
+        "criterionId": "climate",
+        "gap": "Beyond renewable electricity and one solar energy community, no published carbon-reduction target or footprint figure for the bakery's ovens and delivery fleet was found."
+      }
+    ]
+  },
+  {
+    "id": "hofer",
+    "name": "Hofer",
+    "ownerGroup": "Aldi Süd (Albrecht family foundations)",
+    "url": "https://www.hofer.at/",
+    "summary": "Austria's hard-discount chain, operated under the Aldi Süd group with its own brand name. Delivers in Vienna via the personal-shopper service Roksh rather than its own fleet.",
+    "ratings": [
+      {
+        "criterionId": "ownership",
+        "score": 30,
+        "confidence": 0.6,
+        "note": "Hofer KG is part of the Aldi Süd group, wholly owned by Albrecht family foundations (the Siepmann Foundation holds 75%); a large family-foundation conglomerate rather than a public corporation, but still not a local or small independent business.",
+        "sources": [
+          {
+            "publisher": "trend.at",
+            "year": 2022,
+            "tier": "B",
+            "url": "https://www.trend.at/unternehmensprofile/hofer-kg"
+          }
+        ]
+      },
+      {
+        "criterionId": "production",
+        "score": 55,
+        "confidence": 0.55,
+        "note": "Hofer's Zurück zum Ursprung private label has produced to its own 'Prüf Nach' standard, which exceeds EU organic minimums, since 2006, sourcing more than 450 products from about 5,000 Austrian farmers with batch-level farm traceability; a substantive, exclusively-Hofer organic-plus program, though still a minority of the full hard-discount assortment. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Zurück zum Ursprung / HOFER",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.zurueckzumursprung.at/grundwerte-nachhaltigkeit/ueber-die-marke/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "climate",
+        "score": 40,
+        "confidence": 0.45,
+        "note": "Hofer has claimed CO2-neutral operations on 100% Austrian green electricity since 2016, presenting itself as the first Austrian food retailer to do so, but a Verein für Konsumenteninformation (VKI) Greenwashing-Check in April 2025 found that Hofer's 'Heute für Morgen' sustainability marketing overstated a legally mandated 2025 deposit-return rollout as if it were a voluntary company initiative.",
+        "sources": [
+          {
+            "publisher": "Verein für Konsumenteninformation (konsument.at)",
+            "year": 2025,
+            "tier": "A",
+            "url": "https://konsument.at/gwc/hofer-lidl"
+          }
+        ]
+      },
+      {
+        "criterionId": "employees",
+        "score": 72,
+        "confidence": 0.6,
+        "note": "Hofer pays apprentices 1,400/1,600/2,000 euros gross across the three-year apprenticeship, about 17,304 euros above the retail collective agreement in total, one of the most attractive apprentice wage packages in Austrian retail, and has run a large annual apprentice recruitment drive for over 20 years. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "karriere.SN.at",
+            "year": 2026,
+            "tier": "B",
+            "url": "https://karriere.sn.at/karriere-ratgeber/ausbildung-lehre/so-viel-verdienen-lehrlinge-in-oesterreich-82752325",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "regenerative",
+        "score": 48,
+        "confidence": 0.45,
+        "note": "Zurück zum Ursprung's 'Prüf Nach' standard bundles regionality, biodiversity, animal welfare and full farm traceability for about 5,000 Austrian farmers, a more substantive single program than the organic side-lines run by Billa or Spar, but it is still not an independently certified regenerative-agriculture scheme and covers only the private-label organic range within a hard-discount store. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Zurück zum Ursprung / HOFER",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.zurueckzumursprung.at/grundwerte-nachhaltigkeit/ueber-die-marke/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "reuse",
+        "score": 55,
+        "confidence": 0.55,
+        "note": "Hofer's 'Verpackungsmission', running since September 2018, targets 100% recyclable private-label packaging (reached for the standard range by end of 2022) and a 30% reduction in private-label packaging material by end of 2025; Hofer reports roughly 4,000 tonnes of primary plastic avoided per year and 80% of fruit and vegetables sold in more sustainable or no packaging, concrete measured results ahead of Billa's or Spar's. No publish or last-updated date is shown on this trade-press recap article; year reflects this research's access date (2026), not a confirmed publish date, though the programme's own milestones (2018 launch, 2022 and 2025 targets) are independently dated.",
+        "sources": [
+          {
+            "publisher": "Gabot.de",
+            "year": 2026,
+            "tier": "B",
+            "url": "https://www.gabot.de/ansicht/hofer-zwischenbilanz-der-hofer-verpackungsmission-402205.html",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "regional",
+        "score": 45,
+        "confidence": 0.45,
+        "note": "Zurück zum Ursprung sources organic main ingredients from defined Austrian regions for its own-brand range, but the broader hard-discount assortment is standard, largely imported private-label grocery goods, not marketed as regionally curated. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Zurück zum Ursprung / HOFER",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.zurueckzumursprung.at/grundwerte-nachhaltigkeit/ueber-die-marke/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "natural",
+        "score": 50,
+        "confidence": 0.45,
+        "note": "Zurück zum Ursprung products exceed EU organic minimums (genetic-engineering-free, defined animal-welfare and quality criteria), but this covers a defined organic private-label range within a store otherwise stocked with conventional hard-discount groceries. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Zurück zum Ursprung / HOFER",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.zurueckzumursprung.at/grundwerte-nachhaltigkeit/ueber-die-marke/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "price",
+        "score": 80,
+        "confidence": 0.65,
+        "note": "Hofer is Austria's classic hard-discount chain; the AK Preismonitor found discount retailers on average 10.1% cheaper than conventional supermarkets like Billa and Spar in March 2026, making Hofer the cheapest of the four chains researched.",
+        "sources": [
+          {
+            "publisher": "5min.at",
+            "year": 2026,
+            "tier": "B",
+            "url": "https://www.5min.at/oesterreich/5202603251000/ak-preismonitor-aufatmen-im-supermarkt-von-wegen/"
+          }
+        ]
+      }
+    ],
+    "regenerativeAnalysis": "Hofer sits in an unusual position: its Zurück zum Ursprung private label is the most substantively organic-plus programme researched here, built on a Prüf Nach standard that has exceeded EU organic minimums since 2006, sourcing more than 450 products from about 5,000 Austrian farmers with full farm-level traceability, and its Verpackungsmission has delivered measurable results, roughly 4,000 tonnes of primary plastic avoided a year and 80% of fruit and vegetables in more sustainable or no packaging. Ownership pulls the other way: Hofer belongs to Aldi Süd, wholly controlled by Albrecht family foundations, a large family-foundation conglomerate rather than a locally rooted or small enterprise, and the great majority of a Hofer store remains standard hard-discount groceries outside Zurück zum Ursprung's reach. Hofer's climate-neutral claim, in place since 2016, has drawn a formal Verein für Konsumenteninformation greenwashing finding in April 2025, which concluded that marketing the legally mandated 2025 deposit-return rollout as Hofer's own voluntary 'Heute für Morgen' sustainability initiative overstated what the company chose to do. Hofer is also, by a wide margin, the cheapest of the four chains researched, roughly 10% below conventional supermarket prices per the Arbeiterkammer's March 2026 price monitor, which is exactly why it is placed last here: cheap and convenient is easiest to choose and hardest to interrogate.",
+    "gapToIdeal": [
+      {
+        "criterionId": "ownership",
+        "gap": "Hofer is part of the Aldi Süd group, wholly controlled by Albrecht family foundations, a large conglomerate rather than a small or locally rooted enterprise."
+      },
+      {
+        "criterionId": "climate",
+        "gap": "Hofer's 'climate-neutral since 2016' claim coexists with an April 2025 VKI greenwashing finding about how its sustainability marketing framed a legally mandated measure as a voluntary initiative."
+      },
+      {
+        "criterionId": "regional",
+        "gap": "Zurück zum Ursprung's regional sourcing covers its own organic private label only; the bulk of Hofer's hard-discount assortment is standard, largely imported grocery goods, not regionally curated."
+      }
+    ]
+  }
+]

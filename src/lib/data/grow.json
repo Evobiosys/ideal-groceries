@@ -1,0 +1,146 @@
+{
+  "crops": [
+    {
+      "id": "leaf-lettuce",
+      "name": "Leaf lettuce",
+      "whyHome": "Spoils fast after harvest, so home-grown beats any supply chain: baby leaves can be cut a handful at a time, right before eating.",
+      "difficulty": "easy",
+      "yearRound": true,
+      "indoorOk": true,
+      "daysToHarvest": 28,
+      "sources": [
+        {
+          "publisher": "GardeningSoul",
+          "year": 2026,
+          "tier": "C",
+          "url": "https://gardeningsoul.com/15-vegetables-you-can-harvest-in-30-days/",
+          "accessed": 2026
+        }
+      ]
+    },
+    {
+      "id": "garden-cress",
+      "name": "Garden cress",
+      "whyHome": "Wilts within a day or two of cutting, one of the few salad greens that genuinely cannot be bought fresh at any distance.",
+      "difficulty": "easy",
+      "yearRound": true,
+      "indoorOk": true,
+      "daysToHarvest": 12,
+      "sources": [
+        {
+          "publisher": "GardeningSoul",
+          "year": 2026,
+          "tier": "C",
+          "url": "https://gardeningsoul.com/15-vegetables-you-can-harvest-in-30-days/",
+          "accessed": 2026
+        }
+      ]
+    },
+    {
+      "id": "radish",
+      "name": "Radish",
+      "whyHome": "Roots turn woody and pithy within days of harvest, so home-grown radishes taste nothing like a week-old bag from the shop.",
+      "difficulty": "easy",
+      "yearRound": false,
+      "indoorOk": false,
+      "daysToHarvest": 25,
+      "sources": [
+        {
+          "publisher": "GardeningSoul",
+          "year": 2026,
+          "tier": "C",
+          "url": "https://gardeningsoul.com/15-vegetables-you-can-harvest-in-30-days/",
+          "accessed": 2026
+        }
+      ]
+    },
+    {
+      "id": "arugula",
+      "name": "Arugula (rocket)",
+      "whyHome": "Leaves turn bitter and go limp fast once picked, and true baby leaves are barely sold fresh at all.",
+      "difficulty": "easy",
+      "yearRound": false,
+      "indoorOk": false,
+      "daysToHarvest": 25,
+      "sources": [
+        {
+          "publisher": "GardeningSoul",
+          "year": 2026,
+          "tier": "C",
+          "url": "https://gardeningsoul.com/15-vegetables-you-can-harvest-in-30-days/",
+          "accessed": 2026
+        }
+      ]
+    },
+    {
+      "id": "spinach",
+      "name": "Spinach",
+      "whyHome": "Leaves wilt and lose nutrients within a day of harvest, a textbook case for growing your own instead of buying a bag.",
+      "difficulty": "medium",
+      "yearRound": false,
+      "indoorOk": false,
+      "daysToHarvest": 28,
+      "sources": [
+        {
+          "publisher": "GardeningSoul",
+          "year": 2026,
+          "tier": "C",
+          "url": "https://gardeningsoul.com/15-vegetables-you-can-harvest-in-30-days/",
+          "accessed": 2026
+        }
+      ]
+    },
+    {
+      "id": "spring-onion-regrowth",
+      "name": "Spring onion (regrown from scraps)",
+      "whyHome": "Regrows for free from the root end of a kitchen scrap in a glass of water, about as close as a vegetable gets to a self-planting kit.",
+      "difficulty": "easy",
+      "yearRound": true,
+      "indoorOk": true,
+      "daysToHarvest": 14,
+      "sources": [
+        {
+          "publisher": "A Piece Of Rainbow",
+          "year": 2025,
+          "tier": "C",
+          "url": "https://www.apieceofrainbow.com/regrow-green-onions-scallions/"
+        }
+      ]
+    },
+    {
+      "id": "basil",
+      "name": "Basil",
+      "whyHome": "Loses flavor and wilts within hours of cutting, so a live plant on the windowsill beats any store-bought bunch.",
+      "difficulty": "medium",
+      "yearRound": true,
+      "indoorOk": true,
+      "daysToHarvest": 40,
+      "sources": [
+        {
+          "publisher": "Gardening Know How",
+          "year": 2024,
+          "tier": "C",
+          "url": "https://www.gardeningknowhow.com/edible/herbs/basil/information-on-how-to-grow-basil-indoors.htm"
+        }
+      ]
+    },
+    {
+      "id": "microgreens-mixed",
+      "name": "Microgreens (mixed)",
+      "whyHome": "Harvested days after sowing and best eaten within hours, the fastest-spoiling 'vegetable' there is, so shop-bought ones are rarely fresh.",
+      "difficulty": "easy",
+      "yearRound": true,
+      "indoorOk": true,
+      "daysToHarvest": 10,
+      "sources": [
+        {
+          "publisher": "Indoor Garden Space",
+          "year": 2026,
+          "tier": "C",
+          "url": "https://indoorgardenspace.com/how-to-grow-microgreens-indoors/",
+          "accessed": 2026
+        }
+      ]
+    }
+  ]
+}

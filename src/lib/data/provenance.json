@@ -1,0 +1,2393 @@
+{
+  "chains": [
+    {
+      "id": "ja-natuerlich-milk",
+      "product": "Organic milk (Ja! Natürlich, Billa)",
+      "stages": [
+        {
+          "stage": "producer",
+          "actor": "Organic dairy farmers in the Pinzgau and Pongau regions (e.g. the Saller-Kraft family farm, St. Johann im Pongau), supplying under REWE's separate organic-milk collection route",
+          "location": "Pinzgau/Pongau, Salzburg province, Austria",
+          "valuesNotes": "Farms meet Ja! Natürlich's own pasture-based welfare standard (year-round outdoor access, minimum pasture days on species-rich meadows). That standard is administered and verified by REWE's organic-brand program itself; no independently audited third-party certificate is shown on this source.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "REWE Group in Österreich (Newsroom)",
+              "year": 2024,
+              "tier": "C",
+              "url": "https://rewe-group.at/en/newsroom/2024/04/ja-natuerlich-and-pinzgau-milch-stand-for-the-highest-animal-welfare-a-strong-partnership-for-30-years"
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "production",
+              "score": 78,
+              "note": "Ja! Natürlich's pasture-based welfare standard requires year-round outdoor access on species-rich meadows, but that standard is administered and verified by REWE's own organic-brand program rather than an independent certifier.",
+              "sources": [
+                {
+                  "publisher": "REWE Group in Österreich (Newsroom)",
+                  "year": 2024,
+                  "tier": "C",
+                  "url": "https://rewe-group.at/en/newsroom/2024/04/ja-natuerlich-and-pinzgau-milch-stand-for-the-highest-animal-welfare-a-strong-partnership-for-30-years"
+                }
+              ]
+            },
+            {
+              "criterionId": "regional",
+              "score": 70,
+              "note": "Sourced from the Pinzgau/Pongau region of Salzburg province: within Austria, but a considerable distance from Vienna.",
+              "sources": [
+                {
+                  "publisher": "REWE Group in Österreich (Newsroom)",
+                  "year": 2024,
+                  "tier": "C",
+                  "url": "https://rewe-group.at/en/newsroom/2024/04/ja-natuerlich-and-pinzgau-milch-stand-for-the-highest-animal-welfare-a-strong-partnership-for-30-years"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "processing",
+          "actor": "Pinzgau Milch dairy, Maishofen",
+          "location": "Maishofen, Salzburg province, Austria",
+          "valuesNotes": "Runs a physically separate collection route for this milk so it is never mixed with conventional milk from the same suppliers. The dairy's precise annual processing volume for this specific brand is not confirmed by either source below; only the general partnership and the separate-collection practice are.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "REWE Group in Österreich (Newsroom)",
+              "year": 2024,
+              "tier": "C",
+              "url": "https://rewe-group.at/en/newsroom/2024/04/ja-natuerlich-and-pinzgau-milch-stand-for-the-highest-animal-welfare-a-strong-partnership-for-30-years"
+            },
+            {
+              "publisher": "wlw.at (business directory listing for Pinzgau Milch Produktions GmbH)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.wlw.at/de/firma/pinzgau-milch-produktions-gmbh-147216/produkte/pinzgau-milch-molkerei-in-maishofen-35047737",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "stewardship",
+              "score": 65,
+              "note": "Pinzgau Milch runs a physically separate collection route for this milk so it is never mixed with conventional milk from the same suppliers, protecting the organic chain of custody, though the dairy's precise annual volume for this brand is not confirmed.",
+              "sources": [
+                {
+                  "publisher": "REWE Group in Österreich (Newsroom)",
+                  "year": 2024,
+                  "tier": "C",
+                  "url": "https://rewe-group.at/en/newsroom/2024/04/ja-natuerlich-and-pinzgau-milch-stand-for-the-highest-animal-welfare-a-strong-partnership-for-30-years"
+                },
+                {
+                  "publisher": "wlw.at (business directory listing for Pinzgau Milch Produktions GmbH)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.wlw.at/de/firma/pinzgau-milch-produktions-gmbh-147216/produkte/pinzgau-milch-molkerei-in-maishofen-35047737",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "transport",
+          "known": false,
+          "gap": "No source names the distribution route or logistics operator moving this milk from the Maishofen dairy to Vienna stores. REWE documents a general Austrian logistics network, including a Billa fresh-goods centre in St. Veit an der Glan (Carinthia), but nothing confirms that centre, or any specific route, actually handles this product."
+        },
+        {
+          "stage": "retail",
+          "actor": "Billa, Billa Plus and Merkur supermarkets (REWE International AG)",
+          "location": "Austria-wide, including Vienna",
+          "valuesNotes": "Ja! Natürlich is REWE's own organic private label, sold only through its own store banners rather than through competing chains. (Undated page, accessed 2026.)",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "Wikipedia",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://de.wikipedia.org/wiki/Ja!_Nat%C3%BCrlich",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "ownership",
+              "score": 25,
+              "note": "Billa, Billa Plus and Merkur are banners of REWE International AG, a large multinational-linked retail group, which scores low on this criterion's preference for commons, cooperative, family and SME structures over large corporations.",
+              "sources": [
+                {
+                  "publisher": "Wikipedia",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://de.wikipedia.org/wiki/Ja!_Nat%C3%BCrlich",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "productId": "milk-1l",
+      "providerId": "billa"
+    },
+    {
+      "id": "zurueck-zum-ursprung-brot",
+      "product": "Organic bread (Zurück zum Ursprung, Hofer)",
+      "stages": [
+        {
+          "stage": "producer",
+          "actor": "A network of contracted Austrian 'Original-Bauern' (original farmers) growing organic grain under long-term contracts",
+          "location": "Austria (multiple regions; individual farmers named per batch)",
+          "valuesNotes": "Each batch is traceable to specific named farmers: shoppers can enter a batch code or best-before date on the brand's site to see farmer portraits and a map of origin. That per-batch lookup is backed by the brand's own 'Prüf Nach!' quality-assurance database, which records inspection reports, analyses and release protocols from feed supplier through farm through processor. Farmer count not independently confirmed; omitted. (Undated pages, accessed 2026.)",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "Zurück zum Ursprung (Hofer): Rückverfolgung",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.zurueckzumursprung.at/grundwerte-nachhaltigkeit/rueckverfolgung/",
+              "accessed": 2026
+            },
+            {
+              "publisher": "Zurück zum Ursprung (Hofer): Qualitätssicherung",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.zurueckzumursprung.at/grundwerte-nachhaltigkeit/qualitaetssicherung/",
+              "accessed": 2026
+            },
+            {
+              "publisher": "bewusstkaufen.at (Label-Kompass)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.bewusstkaufen.at/label-kompass/zurueck-zum-ursprung/",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "production",
+              "score": 80,
+              "note": "Grain is grown under long-term organic contracts with per-batch traceability: shoppers can enter a batch code to see the individual farmer and a map of origin, backed by the brand's own 'Prüf Nach!' quality-assurance database.",
+              "sources": [
+                {
+                  "publisher": "Zurück zum Ursprung (Hofer): Rückverfolgung",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.zurueckzumursprung.at/grundwerte-nachhaltigkeit/rueckverfolgung/",
+                  "accessed": 2026
+                },
+                {
+                  "publisher": "Zurück zum Ursprung (Hofer): Qualitätssicherung",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.zurueckzumursprung.at/grundwerte-nachhaltigkeit/qualitaetssicherung/",
+                  "accessed": 2026
+                },
+                {
+                  "publisher": "bewusstkaufen.at (Label-Kompass)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.bewusstkaufen.at/label-kompass/zurueck-zum-ursprung/",
+                  "accessed": 2026
+                }
+              ]
+            },
+            {
+              "criterionId": "ownership",
+              "score": 68,
+              "note": "Grain comes from a network of independent contracted Austrian 'Original-Bauern' family farms rather than a single vertically integrated operation, though the exact number of farms is not independently confirmed.",
+              "sources": [
+                {
+                  "publisher": "Zurück zum Ursprung (Hofer): Rückverfolgung",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.zurueckzumursprung.at/grundwerte-nachhaltigkeit/rueckverfolgung/",
+                  "accessed": 2026
+                },
+                {
+                  "publisher": "Zurück zum Ursprung (Hofer): Qualitätssicherung",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.zurueckzumursprung.at/grundwerte-nachhaltigkeit/qualitaetssicherung/",
+                  "accessed": 2026
+                },
+                {
+                  "publisher": "bewusstkaufen.at (Label-Kompass)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.bewusstkaufen.at/label-kompass/zurueck-zum-ursprung/",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "processing",
+          "known": false,
+          "gap": "Zurück zum Ursprung's own materials say the bread is baked by 'Austrian bakeries' and finished fresh daily in Hofer's in-store Backbox, but no source names a specific mill or bakery, so the actual processing actor cannot be established."
+        },
+        {
+          "stage": "transport",
+          "known": false,
+          "gap": "No source describes how grain or dough moves from the named contract farmers to the unnamed bakeries, or from those bakeries into Hofer's Backbox network."
+        },
+        {
+          "stage": "retail",
+          "actor": "Hofer supermarkets (Aldi Süd Österreich)",
+          "location": "Austria-wide, including Vienna",
+          "valuesNotes": "Zurück zum Ursprung is Hofer's own organic house brand, launched in 2006 as a project between organic-food entrepreneur Werner Lampert, around 200 Murau hay-milk farms and Hofer, and sold exclusively in Hofer stores.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "Zurück zum Ursprung (Hofer): Rückverfolgung",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.zurueckzumursprung.at/grundwerte-nachhaltigkeit/rueckverfolgung/",
+              "accessed": 2026
+            },
+            {
+              "publisher": "LAMPERT Nachhaltigkeit (Werner Lampert's own consultancy, reference case)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://lampert-nachhaltigkeit.com/referenzen/zurueck-zum-ursprung/",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "ownership",
+              "score": 20,
+              "note": "Hofer is the Austrian banner of Aldi Süd, a large multinational discount retail group, which scores low on this criterion's preference for smaller and cooperative structures.",
+              "sources": [
+                {
+                  "publisher": "Zurück zum Ursprung (Hofer): Rückverfolgung",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.zurueckzumursprung.at/grundwerte-nachhaltigkeit/rueckverfolgung/",
+                  "accessed": 2026
+                },
+                {
+                  "publisher": "LAMPERT Nachhaltigkeit (Werner Lampert's own consultancy, reference case)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://lampert-nachhaltigkeit.com/referenzen/zurueck-zum-ursprung/",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "productId": "bread-house-500g",
+      "providerId": "hofer"
+    },
+    {
+      "id": "adamah-biokistl",
+      "product": "Organic vegetable box (Adamah BioKistl, direct farm)",
+      "stages": [
+        {
+          "stage": "producer",
+          "actor": "ADAMAH BioHof, founded by Gerhard and Sigrid Zoubek, now run by their four adult children",
+          "location": "Glinzendorf, Marchfeld, Lower Austria (about 10 km from Vienna)",
+          "valuesNotes": "Farms roughly 100 hectares of its own organic land in the Marchfeld. Some box items are sourced from organic partner farms regionally and internationally rather than grown on-site, so not every item in a given box traces back to this one farm. (Undated page, accessed 2026.)",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "BIO AUSTRIA",
+              "year": 2026,
+              "tier": "B",
+              "url": "https://www.bio-austria.at/biobauer/adamah/",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "production",
+              "score": 92,
+              "note": "ADAMAH farms roughly 100 hectares of its own certified-organic land in the Marchfeld; some box items come from partner farms instead, so not every item traces back to this one farm, but the vegetable itself is grown organically.",
+              "sources": [
+                {
+                  "publisher": "BIO AUSTRIA",
+                  "year": 2026,
+                  "tier": "B",
+                  "url": "https://www.bio-austria.at/biobauer/adamah/",
+                  "accessed": 2026
+                }
+              ]
+            },
+            {
+              "criterionId": "ownership",
+              "score": 90,
+              "note": "Family-run farm founded by Gerhard and Sigrid Zoubek, now operated by their four adult children: a family enterprise rather than a corporate structure.",
+              "sources": [
+                {
+                  "publisher": "BIO AUSTRIA",
+                  "year": 2026,
+                  "tier": "B",
+                  "url": "https://www.bio-austria.at/biobauer/adamah/",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "processing",
+          "actor": "ADAMAH BioHof itself",
+          "location": "Glinzendorf, Marchfeld",
+          "valuesNotes": "Vegetables and fruit are washed and packed into the BioKistl on the farm's own site rather than passing through a separate third-party packing facility.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "BIO AUSTRIA",
+              "year": 2026,
+              "tier": "B",
+              "url": "https://www.bio-austria.at/biobauer/adamah/",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "natural",
+              "score": 85,
+              "note": "Vegetables are washed and packed into the BioKistl on the farm's own site rather than passing through a separate industrial packing facility.",
+              "sources": [
+                {
+                  "publisher": "BIO AUSTRIA",
+                  "year": 2026,
+                  "tier": "B",
+                  "url": "https://www.bio-austria.at/biobauer/adamah/",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "transport",
+          "actor": "Heavy Pedals bicycle courier service (Vienna deliveries)",
+          "location": "Vienna city area; wider Lower Austria and Burgenland served by other means",
+          "valuesNotes": "Vienna deliveries run by bicycle courier, with each delivery zone served once a week to keep routes efficient; remaining transport emissions are offset through a partnership with Mindful Mission. (Undated page, accessed 2026.)",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "Zero Waste Austria",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.zerowasteaustria.at/adamahbiohof.html",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "climate",
+              "score": 88,
+              "note": "Vienna deliveries run by bicycle courier with each zone served once a week to keep routes efficient; remaining transport emissions are offset through a partnership with Mindful Mission.",
+              "sources": [
+                {
+                  "publisher": "Zero Waste Austria",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.zerowasteaustria.at/adamahbiohof.html",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "retail",
+          "actor": "Direct subscription and one-off orders through ADAMAH's own online shop, plus an on-farm shop (Hofladen) in Glinzendorf",
+          "location": "Delivery area: Vienna, Lower Austria and Burgenland; farm shop in Glinzendorf",
+          "valuesNotes": "No supermarket or wholesaler sits between the farm and the household; the farm is both grower and retailer.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "BIO AUSTRIA",
+              "year": 2026,
+              "tier": "B",
+              "url": "https://www.bio-austria.at/biobauer/adamah/",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "regional",
+              "score": 95,
+              "note": "Direct farm-to-household sales and an on-farm shop in Glinzendorf, about 10 km from Vienna, with no supermarket or wholesaler intermediary.",
+              "sources": [
+                {
+                  "publisher": "BIO AUSTRIA",
+                  "year": 2026,
+                  "tier": "B",
+                  "url": "https://www.bio-austria.at/biobauer/adamah/",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "productId": "tomatoes-1kg",
+      "providerId": "adamah"
+    },
+    {
+      "id": "ja-natuerlich-butter-billa",
+      "product": "Organic butter (Ja! Natürlich, Billa)",
+      "productId": "butter-250g",
+      "providerId": "billa",
+      "stages": [
+        {
+          "stage": "producer",
+          "actor": "Network of roughly 7,000 organic partner farms across Austria supplying Ja! Natürlich; the product page confirms the cream is Austrian and organic but does not name a specific supplying farm for this butter",
+          "location": "Austria (nationwide network; no specific region named for this product)",
+          "valuesNotes": "Unlike the milk chain above, where a specific Pinzgau/Pongau farm example and dairy are documented, this butter's product page only confirms 'Austrian cream from organic agriculture' as the single ingredient, with no named farm or region.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "Wikipedia",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://de.wikipedia.org/wiki/Ja!_Nat%C3%BCrlich",
+              "accessed": 2026
+            },
+            {
+              "publisher": "Ja! Natürlich (janatuerlich.at): Österreichische Bio-Butter",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.janatuerlich.at/produkte/kategorie/milchprodukte-bio-milchprodukte/oesterreichische-bio-butter/",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "production",
+              "score": 76,
+              "note": "Certified organic cream sourced from Austria, but without the region- or farm-level specificity confirmed for the milk chain, so scored slightly lower on confidence.",
+              "sources": [
+                {
+                  "publisher": "Ja! Natürlich (janatuerlich.at): Österreichische Bio-Butter",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.janatuerlich.at/produkte/kategorie/milchprodukte-bio-milchprodukte/oesterreichische-bio-butter/",
+                  "accessed": 2026
+                }
+              ]
+            },
+            {
+              "criterionId": "regional",
+              "score": 55,
+              "note": "Sourced nationwide across Austria's ~7,000-farm organic network rather than from one identified region, so scored as domestic but not locally specific.",
+              "sources": [
+                {
+                  "publisher": "Wikipedia",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://de.wikipedia.org/wiki/Ja!_Nat%C3%BCrlich",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "processing",
+          "known": false,
+          "gap": "Neither the Ja! Natürlich butter product page nor REWE's Pinzgau Milch partnership article names a specific dairy or churning facility for this butter. Pinzgau Milch is confirmed to process Ja! Natürlich milk, yogurt and cheese, but butter is not named among its confirmed product lines for this brand."
+        },
+        {
+          "stage": "transport",
+          "known": false,
+          "gap": "No source names the distribution route or logistics operator moving this butter from its (unconfirmed) Austrian processing site to Vienna stores."
+        },
+        {
+          "stage": "retail",
+          "actor": "Billa, Billa Plus and Merkur supermarkets (REWE International AG)",
+          "location": "Austria-wide, including Vienna",
+          "valuesNotes": "Ja! Natürlich is REWE's own organic private label. Per Wikipedia it is sold through Billa, Merkur, Bipa and ADEG (REWE-affiliated banners) plus REWE's AGM subsidiary, and also through the independently owned Sutterlüty chain, which stocks it as a supplier rather than being a REWE banner itself.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "Wikipedia",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://de.wikipedia.org/wiki/Ja!_Nat%C3%BCrlich",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "ownership",
+              "score": 25,
+              "note": "Sold through REWE International AG's own store banners, a large multinational-linked retail group, which scores low on this criterion's preference for smaller and cooperative structures.",
+              "sources": [
+                {
+                  "publisher": "Wikipedia",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://de.wikipedia.org/wiki/Ja!_Nat%C3%BCrlich",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-natuerlich-yogurt-billa",
+      "product": "Organic natural yogurt (Ja! Natürlich, Billa)",
+      "productId": "yogurt-natural-500g",
+      "providerId": "billa",
+      "stages": [
+        {
+          "stage": "producer",
+          "actor": "Organic dairy farmers in the Pinzgau region, Salzburg province, supplying milk that Pinzgau Milch also turns into Ja! Natürlich yogurt",
+          "location": "Pinzgau, Salzburg province, Austria",
+          "valuesNotes": "REWE's own partnership article states Ja! Natürlich fruit yogurts are made from 'the finest organic milk from Pinzgau', the same regional milk supply documented for the Ja! Natürlich milk chain above. Farms meet Ja! Natürlich's own pasture-based welfare standard, verified by REWE's program rather than an independent certifier.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "REWE Group in Österreich (Newsroom)",
+              "year": 2024,
+              "tier": "C",
+              "url": "https://rewe-group.at/en/newsroom/2024/04/ja-natuerlich-and-pinzgau-milch-stand-for-the-highest-animal-welfare-a-strong-partnership-for-30-years"
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "production",
+              "score": 78,
+              "note": "Pasture-based organic dairy farming under REWE's own Ja! Natürlich welfare standard.",
+              "sources": [
+                {
+                  "publisher": "REWE Group in Österreich (Newsroom)",
+                  "year": 2024,
+                  "tier": "C",
+                  "url": "https://rewe-group.at/en/newsroom/2024/04/ja-natuerlich-and-pinzgau-milch-stand-for-the-highest-animal-welfare-a-strong-partnership-for-30-years"
+                }
+              ]
+            },
+            {
+              "criterionId": "regional",
+              "score": 70,
+              "note": "Sourced from the Pinzgau region of Salzburg province: within Austria, but a considerable distance from Vienna.",
+              "sources": [
+                {
+                  "publisher": "REWE Group in Österreich (Newsroom)",
+                  "year": 2024,
+                  "tier": "C",
+                  "url": "https://rewe-group.at/en/newsroom/2024/04/ja-natuerlich-and-pinzgau-milch-stand-for-the-highest-animal-welfare-a-strong-partnership-for-30-years"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "processing",
+          "actor": "Pinzgau Milch dairy, Maishofen",
+          "location": "Maishofen, Salzburg province, Austria",
+          "valuesNotes": "REWE's partnership article names Pinzgau Milch as the processor turning this Pinzgau organic milk into Ja! Natürlich yogurt, alongside milk and cheese; the dairy's precise annual yogurt volume for this brand is not confirmed.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "REWE Group in Österreich (Newsroom)",
+              "year": 2024,
+              "tier": "C",
+              "url": "https://rewe-group.at/en/newsroom/2024/04/ja-natuerlich-and-pinzgau-milch-stand-for-the-highest-animal-welfare-a-strong-partnership-for-30-years"
+            },
+            {
+              "publisher": "wlw.at (business directory listing for Pinzgau Milch Produktions GmbH)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.wlw.at/de/firma/pinzgau-milch-produktions-gmbh-147216/produkte/pinzgau-milch-molkerei-in-maishofen-35047737",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "stewardship",
+              "score": 65,
+              "note": "Pinzgau Milch maintains a dedicated organic collection and processing line for Ja! Natürlich products, separate from conventional milk from the same suppliers.",
+              "sources": [
+                {
+                  "publisher": "REWE Group in Österreich (Newsroom)",
+                  "year": 2024,
+                  "tier": "C",
+                  "url": "https://rewe-group.at/en/newsroom/2024/04/ja-natuerlich-and-pinzgau-milch-stand-for-the-highest-animal-welfare-a-strong-partnership-for-30-years"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "transport",
+          "known": false,
+          "gap": "No source names the distribution route or logistics operator moving this yogurt from the Maishofen dairy to Vienna stores."
+        },
+        {
+          "stage": "retail",
+          "actor": "Billa, Billa Plus and Merkur supermarkets (REWE International AG)",
+          "location": "Austria-wide, including Vienna",
+          "valuesNotes": "Ja! Natürlich is REWE's own organic private label. Per Wikipedia it is sold through Billa, Merkur, Bipa and ADEG (REWE-affiliated banners) plus REWE's AGM subsidiary, and also through the independently owned Sutterlüty chain, which stocks it as a supplier rather than being a REWE banner itself.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "Wikipedia",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://de.wikipedia.org/wiki/Ja!_Nat%C3%BCrlich",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "ownership",
+              "score": 25,
+              "note": "Sold through REWE International AG's own store banners, a large multinational-linked retail group, which scores low on this criterion's preference for smaller and cooperative structures.",
+              "sources": [
+                {
+                  "publisher": "Wikipedia",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://de.wikipedia.org/wiki/Ja!_Nat%C3%BCrlich",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stroeck-semmeln",
+      "product": "Bread rolls, Semmeln (Bäckerei Ströck)",
+      "productId": "bread-rolls-5",
+      "providerId": "stroeck",
+      "stages": [
+        {
+          "stage": "producer",
+          "actor": "Austrian grain farmers across Pannonia/Burgenland, Marchfeld and Upper Austria (wheat flour) and the Waldviertel (rye); Ströck states it has baked exclusively with Austrian-grown flour for years, sourced from these regions",
+          "location": "Austria (Burgenland, Marchfeld, Upper Austria, Waldviertel)",
+          "valuesNotes": "Ströck names these growing regions for quality reasons rather than as a formal farmer-traceability program; no specific farms or farmer count are named for this everyday roll line. Ströck's sustainability page separately confirms named organic-grain partnerships (Kittseer farmers supplying wheat for its Kittseer Bio-Holzofenbrot, and an organic-grain-growing partnership with the Esterhazy family foundation in Burgenland), but no source confirms this Semmeln roll line itself is organic or part of either partnership.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "Bäckerei Ströck: Da back ich her!",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://stroeck.at/neuigkeiten/da-back-ich-her/",
+              "accessed": 2026
+            },
+            {
+              "publisher": "Bäckerei Ströck: Nachhaltigkeit",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://stroeck.at/nachhaltigkeit-alt/",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "regional",
+              "score": 82,
+              "note": "Sourced entirely from named Austrian growing regions rather than imported grain, though not Vienna-local and not farm-specific.",
+              "sources": [
+                {
+                  "publisher": "Bäckerei Ströck: Da back ich her!",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://stroeck.at/neuigkeiten/da-back-ich-her/",
+                  "accessed": 2026
+                }
+              ]
+            },
+            {
+              "criterionId": "production",
+              "score": 48,
+              "note": "100% Austrian-grown flour is confirmed company-wide, but organic status is confirmed only for Ströck's separate named organic lines (the Kittseer Bio-Holzofenbrot, supplied via the Esterhazy-foundation Burgenland partnership), not for this conventional Semmeln roll line, so scored as conventional rather than organic production.",
+              "sources": [
+                {
+                  "publisher": "Bäckerei Ströck: Nachhaltigkeit",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://stroeck.at/nachhaltigkeit-alt/",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "processing",
+          "actor": "Bäckerei Ströck production sites at Johann-Ströck-Gasse and Lexergasse, Vienna Donaustadt",
+          "location": "Vienna Donaustadt, Austria",
+          "valuesNotes": "Ströck is a family business founded in 1970 by Hilda and Johann Ströck, now run by two married couples of the second generation with the third generation already in key positions; the company operates two production sites rather than outsourcing baking.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "Bäckerei Ströck: Unsere Geschichte",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://stroeck.at/ueber-uns/",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "ownership",
+              "score": 75,
+              "note": "A family-owned bakery business now in its third generation, operating its own production sites rather than a large corporate structure, though it has grown to over 80 branches.",
+              "sources": [
+                {
+                  "publisher": "Bäckerei Ströck: Unsere Geschichte",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://stroeck.at/ueber-uns/",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "transport",
+          "known": false,
+          "gap": "No source describes the logistics moving grain or flour from the named farming regions to Ströck's two Vienna production sites, or from those sites to its branch network."
+        },
+        {
+          "stage": "retail",
+          "actor": "Ströck bakery branches (81 in Vienna and the surrounding area), plus institutional supply to hospitals, kindergartens and schools",
+          "location": "Vienna and surrounding area",
+          "valuesNotes": "Ströck sells through its own branch network rather than through supermarkets, and separately supplies public institutions.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "Bäckerei Ströck: Unsere Geschichte",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://stroeck.at/ueber-uns/",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "regional",
+              "score": 90,
+              "note": "Sold entirely through the bakery's own Vienna-area branch network, with no separate national supermarket intermediary.",
+              "sources": [
+                {
+                  "publisher": "Bäckerei Ströck: Unsere Geschichte",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://stroeck.at/ueber-uns/",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "billa-da-komm-ich-her-carrots",
+      "product": "Carrots (BILLA 'Da komm' ich her!')",
+      "productId": "carrots-1kg",
+      "providerId": "billa",
+      "stages": [
+        {
+          "stage": "producer",
+          "actor": "Austrian vegetable farms supplying BILLA's 'Da komm' ich her!' regional-origin range; carrots appear among the range's product imagery",
+          "location": "Austria (federal state disclosed per package; not specified on the general brand page)",
+          "valuesNotes": "BILLA's own brand page states only that its logo lets shoppers see which federal state (Bundesland) their fruit and vegetables come from; it does not claim the grower's name appears on packaging (only the separately named 'Benjamin' potato line advertises full seed-to-cultivation Austrian traceability). A separate press article (cash.at) puts the brand's total seasonal range at roughly 240 items; neither source names a specific carrot-supplying farm.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "BILLA: Da komm' ich her!",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.billa.at/sortiment-und-eigenmarken/eigenmarken/da-komm-ich-her",
+              "accessed": 2026
+            },
+            {
+              "publisher": "cash.at (Rewe International: Hier bin ich)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.cash.at/handel/news/hier-bin-ich-16135",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "regional",
+              "score": 55,
+              "note": "Federal-state-level origin traceability via packaging logo, domestic to Austria, but not farm-specific and not confirmed as Vienna-region.",
+              "sources": [
+                {
+                  "publisher": "BILLA: Da komm' ich her!",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.billa.at/sortiment-und-eigenmarken/eigenmarken/da-komm-ich-her",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "processing",
+          "known": false,
+          "gap": "No source names a washing, grading or packing facility for BILLA's 'Da komm' ich her!' carrots."
+        },
+        {
+          "stage": "transport",
+          "known": false,
+          "gap": "No source describes the logistics route from the contracted vegetable farms to BILLA stores for this product."
+        },
+        {
+          "stage": "retail",
+          "actor": "BILLA supermarkets (REWE International AG)",
+          "location": "Austria-wide, including Vienna",
+          "valuesNotes": "Sold through BILLA's own store network as part of its regional-origin private label.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "BILLA: Da komm' ich her!",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.billa.at/sortiment-und-eigenmarken/eigenmarken/da-komm-ich-her",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "ownership",
+              "score": 25,
+              "note": "Sold through REWE International AG's own store banners, a large multinational-linked retail group.",
+              "sources": [
+                {
+                  "publisher": "BILLA: Da komm' ich her!",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.billa.at/sortiment-und-eigenmarken/eigenmarken/da-komm-ich-her",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "billa-erdaepfel",
+      "product": "Potatoes, Erdäpfel speckig (BILLA)",
+      "productId": "potatoes-1kg",
+      "providerId": "billa",
+      "stages": [
+        {
+          "stage": "producer",
+          "actor": "Austrian potato farms; BILLA's shop lists this line as 'Erdäpfel speckig aus Österreich' (country-of-origin labeled), without naming an individual farm",
+          "location": "Austria (region unspecified for this specific product line)",
+          "valuesNotes": "BILLA separately runs a farmer-named 'Da komm' ich her!' potato line (the 'Benjamin' variety, grown by five contracted farmers in the Weinviertel, Marchfeld and northern Burgenland), but this everyday waxy-potato SKU is not confirmed to be part of that program, so only the country of origin is treated as established here.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "BILLA Online Shop (Kartoffeln category)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://shop.billa.at/kategorie/kartoffeln-13759",
+              "accessed": 2026
+            },
+            {
+              "publisher": "BILLA: Da komm' ich her!",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.billa.at/sortiment-und-eigenmarken/eigenmarken/da-komm-ich-her",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "regional",
+              "score": 55,
+              "note": "Country-of-origin labeled as Austria, but without the regional or farm specificity confirmed for BILLA's separate named potato line.",
+              "sources": [
+                {
+                  "publisher": "BILLA Online Shop (Kartoffeln category)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://shop.billa.at/kategorie/kartoffeln-13759",
+                  "accessed": 2026
+                },
+                {
+                  "publisher": "BILLA: Da komm' ich her!",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.billa.at/sortiment-und-eigenmarken/eigenmarken/da-komm-ich-her",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "processing",
+          "known": false,
+          "gap": "No source names a grading, washing or packing facility between the Austrian farms and the BILLA shelf for this specific potato line."
+        },
+        {
+          "stage": "transport",
+          "known": false,
+          "gap": "No source describes the logistics route from Austrian potato farms to BILLA stores for this product."
+        },
+        {
+          "stage": "retail",
+          "actor": "BILLA supermarkets (REWE International AG)",
+          "location": "Austria-wide, including Vienna",
+          "valuesNotes": "Sold through BILLA's own store network.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "BILLA Online Shop (Kartoffeln category)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://shop.billa.at/kategorie/kartoffeln-13759",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "ownership",
+              "score": 25,
+              "note": "Sold through REWE International AG's own store banners, a large multinational-linked retail group.",
+              "sources": [
+                {
+                  "publisher": "BILLA Online Shop (Kartoffeln category)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://shop.billa.at/kategorie/kartoffeln-13759",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "billa-da-komm-ich-her-onions",
+      "product": "Onions (BILLA 'Da komm' ich her!')",
+      "productId": "onions-1kg",
+      "providerId": "billa",
+      "stages": [
+        {
+          "stage": "producer",
+          "actor": "Austrian vegetable farms supplying BILLA's 'Da komm' ich her!' regional-origin range; onions appear among the range's product imagery",
+          "location": "Austria (federal state disclosed per package; not specified on the general brand page)",
+          "valuesNotes": "BILLA's own brand page states only that its logo lets shoppers see which federal state (Bundesland) their fruit and vegetables come from; it does not claim the grower's name appears on packaging (only the separately named 'Benjamin' potato line advertises full seed-to-cultivation Austrian traceability). A separate press article (cash.at) puts the brand's total seasonal range at roughly 240 items; neither source names a specific onion-supplying farm.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "BILLA: Da komm' ich her!",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.billa.at/sortiment-und-eigenmarken/eigenmarken/da-komm-ich-her",
+              "accessed": 2026
+            },
+            {
+              "publisher": "cash.at (Rewe International: Hier bin ich)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.cash.at/handel/news/hier-bin-ich-16135",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "regional",
+              "score": 55,
+              "note": "Federal-state-level origin traceability via packaging logo, domestic to Austria, but not farm-specific and not confirmed as Vienna-region.",
+              "sources": [
+                {
+                  "publisher": "BILLA: Da komm' ich her!",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.billa.at/sortiment-und-eigenmarken/eigenmarken/da-komm-ich-her",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "processing",
+          "known": false,
+          "gap": "No source names a washing, grading or packing facility for BILLA's 'Da komm' ich her!' onions."
+        },
+        {
+          "stage": "transport",
+          "known": false,
+          "gap": "No source describes the logistics route from the contracted vegetable farms to BILLA stores for this product."
+        },
+        {
+          "stage": "retail",
+          "actor": "BILLA supermarkets (REWE International AG)",
+          "location": "Austria-wide, including Vienna",
+          "valuesNotes": "Sold through BILLA's own store network as part of its regional-origin private label.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "BILLA: Da komm' ich her!",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.billa.at/sortiment-und-eigenmarken/eigenmarken/da-komm-ich-her",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "ownership",
+              "score": 25,
+              "note": "Sold through REWE International AG's own store banners, a large multinational-linked retail group.",
+              "sources": [
+                {
+                  "publisher": "BILLA: Da komm' ich her!",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.billa.at/sortiment-und-eigenmarken/eigenmarken/da-komm-ich-her",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zurueck-zum-ursprung-apples-hofer",
+      "product": "Organic apples (Zurück zum Ursprung, Hofer)",
+      "productId": "apples-1kg",
+      "providerId": "hofer",
+      "stages": [
+        {
+          "stage": "producer",
+          "actor": "Familie Maierhofer, an organic apple farm at Obermamau 14, Karlstetten",
+          "location": "Karlstetten, Lower Austria (the farm's own profile page places it in the 'Weinviertel' apple-growing region)",
+          "valuesNotes": "The family converted to certified organic farming in 2008 and describes working 'in harmony with nature' with responsible treatment of soil and plants; motivated by concerns about conventional agriculture and responsibility to their children and the environment.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "Zurück zum Ursprung (Hofer): Familie Maierhofer",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.zurueckzumursprung.at/bauern-regionen/bauern/maierhofer",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "production",
+              "score": 85,
+              "note": "Certified organic apple farming since 2008, named and profiled by the brand as an individual supplying farm.",
+              "sources": [
+                {
+                  "publisher": "Zurück zum Ursprung (Hofer): Familie Maierhofer",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.zurueckzumursprung.at/bauern-regionen/bauern/maierhofer",
+                  "accessed": 2026
+                }
+              ]
+            },
+            {
+              "criterionId": "stewardship",
+              "score": 78,
+              "note": "Family farm emphasizing soil and plant stewardship as its stated reason for converting to organic methods.",
+              "sources": [
+                {
+                  "publisher": "Zurück zum Ursprung (Hofer): Familie Maierhofer",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.zurueckzumursprung.at/bauern-regionen/bauern/maierhofer",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "processing",
+          "known": false,
+          "gap": "No source names a sorting, grading or packing facility for these apples between the Maierhofer farm and Hofer stores."
+        },
+        {
+          "stage": "transport",
+          "known": false,
+          "gap": "No source describes the logistics route from Karlstetten to Hofer's distribution centers or stores."
+        },
+        {
+          "stage": "retail",
+          "actor": "Hofer supermarkets (Aldi Süd Österreich)",
+          "location": "Austria-wide, including Vienna",
+          "valuesNotes": "Zurück zum Ursprung is Hofer's own organic house brand, sold exclusively in Hofer stores.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "Zurück zum Ursprung (Hofer): Rückverfolgung",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.zurueckzumursprung.at/grundwerte-nachhaltigkeit/rueckverfolgung/",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "ownership",
+              "score": 20,
+              "note": "Hofer is the Austrian banner of Aldi Süd, a large multinational discount retail group.",
+              "sources": [
+                {
+                  "publisher": "Zurück zum Ursprung (Hofer): Rückverfolgung",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.zurueckzumursprung.at/grundwerte-nachhaltigkeit/rueckverfolgung/",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-natuerlich-bananen-peru",
+      "product": "Organic Fairtrade bananas (Ja! Natürlich, Billa)",
+      "productId": "bananas-1kg",
+      "providerId": "billa",
+      "stages": [
+        {
+          "stage": "producer",
+          "actor": "Fairtrade- and organic-certified banana farms in Peru; the specific grower or cooperative is not named on this product's page",
+          "location": "Peru",
+          "valuesNotes": "The BILLA product page for Ja! Natürlich Bananen states the country of origin as Peru and shows both an EU-organic logo and a Fair Trade Mark certification. Fairtrade International's own site separately describes a 'Sustainable Banana' programme covering eleven Fairtrade cooperatives in Peru and the Dominican Republic; that page does not name this specific product or confirm it draws from those particular cooperatives, so the programme is noted as general context, not an established fact about this product.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "BILLA Online Shop (Ja! Natürlich Bananen)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://shop.billa.at/produkte/ja-natuerlich-bananen-00402489",
+              "accessed": 2026
+            },
+            {
+              "publisher": "Fairtrade International (fairtrade.net)",
+              "year": 2026,
+              "tier": "B",
+              "url": "https://www.fairtrade.net/at-de/produkte/fairtrade-produkte/bananen.html",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "production",
+              "score": 75,
+              "note": "Certified organic and Fairtrade banana cultivation in Peru per the product's own certification marks, though the specific farm or cooperative is not disclosed.",
+              "sources": [
+                {
+                  "publisher": "BILLA Online Shop (Ja! Natürlich Bananen)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://shop.billa.at/produkte/ja-natuerlich-bananen-00402489",
+                  "accessed": 2026
+                }
+              ]
+            },
+            {
+              "criterionId": "regional",
+              "score": 15,
+              "note": "Grown in Peru, a long-distance import with no Austrian or EU origin.",
+              "sources": [
+                {
+                  "publisher": "BILLA Online Shop (Ja! Natürlich Bananen)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://shop.billa.at/produkte/ja-natuerlich-bananen-00402489",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "processing",
+          "known": false,
+          "gap": "No source names a ripening or packing facility handling these bananas between Peru and Austria; bananas are typically ripened at a dedicated ripening facility before retail, but none is confirmed for this product."
+        },
+        {
+          "stage": "transport",
+          "known": false,
+          "gap": "No source describes the shipping route or logistics operator moving these bananas from Peru to Austria."
+        },
+        {
+          "stage": "retail",
+          "actor": "Billa, Billa Plus and Merkur supermarkets (REWE International AG)",
+          "location": "Austria-wide, including Vienna",
+          "valuesNotes": "Ja! Natürlich is REWE's own organic private label, sold through REWE's own store banners.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "Wikipedia",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://de.wikipedia.org/wiki/Ja!_Nat%C3%BCrlich",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "ownership",
+              "score": 25,
+              "note": "Sold through REWE International AG's own store banners, a large multinational-linked retail group, which scores low on this criterion's preference for smaller and cooperative structures.",
+              "sources": [
+                {
+                  "publisher": "Wikipedia",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://de.wikipedia.org/wiki/Ja!_Nat%C3%BCrlich",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "billa-rundkornreis",
+      "product": "Round-grain rice (BILLA immer gut, Billa)",
+      "productId": "rice-1kg",
+      "providerId": "billa",
+      "stages": [
+        {
+          "stage": "producer",
+          "actor": "Italian rice farms; BILLA's own product page lists only 'Produktionsland: Italien' with no region or grower named",
+          "location": "Italy",
+          "valuesNotes": "This is BILLA's conventional value line ('Billa immer gut'), not an organic product; no cultivation-quality certification is stated beyond the country of production.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "BILLA Online Shop (BILLA Rundkornreis)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://shop.billa.at/produkte/billa-rundkornreis-00300558",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "production",
+              "score": 40,
+              "note": "No organic or other cultivation-quality certification is stated for this budget-line rice; conventional production is assumed in the absence of any contrary claim.",
+              "sources": [
+                {
+                  "publisher": "BILLA Online Shop (BILLA Rundkornreis)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://shop.billa.at/produkte/billa-rundkornreis-00300558",
+                  "accessed": 2026
+                }
+              ]
+            },
+            {
+              "criterionId": "regional",
+              "score": 30,
+              "note": "Imported from Italy: within the EU, but not Austrian domestic production.",
+              "sources": [
+                {
+                  "publisher": "BILLA Online Shop (BILLA Rundkornreis)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://shop.billa.at/produkte/billa-rundkornreis-00300558",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "processing",
+          "known": false,
+          "gap": "No source names a milling or packing facility for this rice between Italian growing regions and Austria."
+        },
+        {
+          "stage": "transport",
+          "known": false,
+          "gap": "No source describes the logistics route moving this rice from Italy to BILLA stores."
+        },
+        {
+          "stage": "retail",
+          "actor": "BILLA supermarkets (REWE International AG)",
+          "location": "Austria-wide, including Vienna",
+          "valuesNotes": "Sold through BILLA's own store network as part of its conventional value-tier private label.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "BILLA Online Shop (BILLA Rundkornreis)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://shop.billa.at/produkte/billa-rundkornreis-00300558",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "ownership",
+              "score": 25,
+              "note": "Sold through REWE International AG's own store banners, a large multinational-linked retail group.",
+              "sources": [
+                {
+                  "publisher": "BILLA Online Shop (BILLA Rundkornreis)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://shop.billa.at/produkte/billa-rundkornreis-00300558",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recheis-goldmarke-spaghetti",
+      "product": "Spaghetti (Recheis Goldmarke, Billa)",
+      "productId": "pasta-500g",
+      "providerId": "billa",
+      "stages": [
+        {
+          "stage": "producer",
+          "actor": "Erzeugergemeinschaft Zistersdorf (EGZ), a cooperative of more than 200 Austrian family farms in the Weinviertel (Lower Austria) and South Styria, contracted since 2016 to grow durum wheat exclusively for Recheis; plus Austrian hens supplying the recipe's egg content",
+          "location": "Weinviertel (Lower Austria) and South Styria, Austria",
+          "valuesNotes": "Recheis's own site describes the contract-farming arrangement (cultivation area, grain variety, quality standard and purchase volume agreed with the EGZ cooperative before planting, giving farmers price and planning certainty) but does not name individual farms within the 200+-member cooperative. The BILLA product page separately confirms 'streng kontrollierten Eiern aus Österreich' (strictly controlled eggs from Austria) as 15% of the recipe, without naming the egg supplier.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "Recheis: Österreichischer Vertragsanbau",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.recheis.com/oesterreichischer-vertragsanbau/",
+              "accessed": 2026
+            },
+            {
+              "publisher": "BILLA Online Shop (Recheis Goldmarke Spaghetti)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://shop.billa.at/produkte/recheis-goldmarke-spaghetti-00400244",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "production",
+              "score": 78,
+              "note": "Contract-grown Austrian durum wheat under a defined-terms cooperative arrangement (200+ family farms) with cultivation area, variety and quality standard agreed before planting; specific individual farms are not named.",
+              "sources": [
+                {
+                  "publisher": "Recheis: Österreichischer Vertragsanbau",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.recheis.com/oesterreichischer-vertragsanbau/",
+                  "accessed": 2026
+                }
+              ]
+            },
+            {
+              "criterionId": "regional",
+              "score": 85,
+              "note": "Durum wheat and eggs are both sourced domestically within Austria (Weinviertel/South Styria wheat, Austrian eggs) rather than imported.",
+              "sources": [
+                {
+                  "publisher": "BILLA Online Shop (Recheis Goldmarke Spaghetti)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://shop.billa.at/produkte/recheis-goldmarke-spaghetti-00400244",
+                  "accessed": 2026
+                },
+                {
+                  "publisher": "Recheis: Österreichischer Vertragsanbau",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.recheis.com/oesterreichischer-vertragsanbau/",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "processing",
+          "actor": "Josef Recheis Eierteigwaren und Walzmühle GmbH, Hall in Tirol",
+          "location": "Hall in Tirol, Austria",
+          "valuesNotes": "Family-owned since its 1889 founding by Josef and Marianne Recheis, now in its fifth generation under managing director Stefan Recheis (sole managing director since 2023); around 100 staff produce up to 110 tonnes of pasta per day at this single site, using water from the Karwendel nature reserve.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "Recheis: Geschichte",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.recheis.com/ueber-uns/geschichte/",
+              "accessed": 2026
+            },
+            {
+              "publisher": "BILLA Online Shop (Recheis Goldmarke Spaghetti)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://shop.billa.at/produkte/recheis-goldmarke-spaghetti-00400244",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "ownership",
+              "score": 82,
+              "note": "An independent family business now in its fifth generation, still run by a family member as sole managing director, rather than a corporate-group structure.",
+              "sources": [
+                {
+                  "publisher": "Recheis: Geschichte",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.recheis.com/ueber-uns/geschichte/",
+                  "accessed": 2026
+                }
+              ]
+            },
+            {
+              "criterionId": "natural",
+              "score": 68,
+              "note": "Production uses mountain spring water from the Karwendel nature reserve; no further detail on additives or processing intensity is given.",
+              "sources": [
+                {
+                  "publisher": "BILLA Online Shop (Recheis Goldmarke Spaghetti)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://shop.billa.at/produkte/recheis-goldmarke-spaghetti-00400244",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "transport",
+          "known": false,
+          "gap": "No source describes the logistics moving durum wheat or eggs from the Weinviertel/South Styria farms to the Hall in Tirol production site, or from there to BILLA stores."
+        },
+        {
+          "stage": "retail",
+          "actor": "BILLA supermarkets (REWE International AG)",
+          "location": "Austria-wide, including Vienna",
+          "valuesNotes": "Sold through BILLA's own store network as a branded third-party product rather than a private label.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "BILLA Online Shop (Recheis Goldmarke Spaghetti)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://shop.billa.at/produkte/recheis-goldmarke-spaghetti-00400244",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "ownership",
+              "score": 25,
+              "note": "Sold through REWE International AG's own store banners, a large multinational-linked retail group.",
+              "sources": [
+                {
+                  "publisher": "BILLA Online Shop (Recheis Goldmarke Spaghetti)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://shop.billa.at/produkte/recheis-goldmarke-spaghetti-00400244",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zurueck-zum-ursprung-haferflocken",
+      "product": "Organic oat flakes (Zurück zum Ursprung, Hofer)",
+      "productId": "oats-500g",
+      "providerId": "hofer",
+      "stages": [
+        {
+          "stage": "producer",
+          "actor": "Austrian oat farmers in the Waldviertel (Lower Austria); the product's own packaging states 'aus Waldviertler Hafer' but no individual farm is named",
+          "location": "Waldviertel, Lower Austria, Austria",
+          "valuesNotes": "Per KONSUMENT.AT's independent product check, the packaging front states the oats come from the Waldviertel; no farmer or farm count is confirmed.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "KONSUMENT.AT (Verein für Konsumenteninformation)",
+              "year": 2026,
+              "tier": "B",
+              "url": "https://konsument.at/lebensmittel-check/zurueck-zum-ursprung-kleinblaettrige-haferflocken",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "regional",
+              "score": 70,
+              "note": "Oats sourced from the Waldviertel region of Lower Austria per the product's own packaging claim: domestic and regionally specific, though not farm-named.",
+              "sources": [
+                {
+                  "publisher": "KONSUMENT.AT (Verein für Konsumenteninformation)",
+                  "year": 2026,
+                  "tier": "B",
+                  "url": "https://konsument.at/lebensmittel-check/zurueck-zum-ursprung-kleinblaettrige-haferflocken",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "processing",
+          "actor": "The sole Austrian oat-flaking facility that meets Hofer's 'Prüf Nach!' standard, located in Hörbranz, Vorarlberg",
+          "location": "Hörbranz, Vorarlberg, Austria",
+          "valuesNotes": "Per KONSUMENT.AT's product check, Hofer states it currently has only one Austrian processor for large- and small-leaf oat flakes meeting its 'Prüf Nach!' standard, located in Vorarlberg; raw oats are trucked there from the Waldviertel for flaking and packaging.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "KONSUMENT.AT (Verein für Konsumenteninformation)",
+              "year": 2026,
+              "tier": "B",
+              "url": "https://konsument.at/lebensmittel-check/zurueck-zum-ursprung-kleinblaettrige-haferflocken",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "stewardship",
+              "score": 45,
+              "note": "The 'Prüf Nach!' standard requires a single designated Austrian processor for these oat flakes, but that processor sits in Vorarlberg, on the opposite side of the country from the Waldviertel growing region, undercutting the regional-sourcing story implied by the 'Waldviertler Hafer' packaging claim.",
+              "sources": [
+                {
+                  "publisher": "KONSUMENT.AT (Verein für Konsumenteninformation)",
+                  "year": 2026,
+                  "tier": "B",
+                  "url": "https://konsument.at/lebensmittel-check/zurueck-zum-ursprung-kleinblaettrige-haferflocken",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "transport",
+          "actor": "Truck transport of raw oats from Waldviertel growing farms to the Hörbranz, Vorarlberg processing facility, then distribution of the finished, packaged product back across Austria to Hofer stores",
+          "location": "Waldviertel (Lower Austria) to Hörbranz (Vorarlberg) and onward to Hofer stores nationwide",
+          "valuesNotes": "KONSUMENT.AT's review is the only source describing this route; no distance figure, emissions estimate, or logistics operator is given, so treat the route as confirmed but its scale as unquantified.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "KONSUMENT.AT (Verein für Konsumenteninformation)",
+              "year": 2026,
+              "tier": "B",
+              "url": "https://konsument.at/lebensmittel-check/zurueck-zum-ursprung-kleinblaettrige-haferflocken",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "climate",
+              "score": 30,
+              "note": "The oats cross Austria twice: once from the Waldviertel to the Vorarlberg processor, then again as finished product back out to stores nationwide, a materially longer route than a product processed near where it is grown.",
+              "sources": [
+                {
+                  "publisher": "KONSUMENT.AT (Verein für Konsumenteninformation)",
+                  "year": 2026,
+                  "tier": "B",
+                  "url": "https://konsument.at/lebensmittel-check/zurueck-zum-ursprung-kleinblaettrige-haferflocken",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "retail",
+          "actor": "Hofer supermarkets (Aldi Süd Österreich)",
+          "location": "Austria-wide, including Vienna",
+          "valuesNotes": "Zurück zum Ursprung is Hofer's own organic house brand, sold exclusively in Hofer stores.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "Zurück zum Ursprung (Hofer): Rückverfolgung",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.zurueckzumursprung.at/grundwerte-nachhaltigkeit/rueckverfolgung/",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "ownership",
+              "score": 20,
+              "note": "Hofer is the Austrian banner of Aldi Süd, a large multinational discount retail group.",
+              "sources": [
+                {
+                  "publisher": "Zurück zum Ursprung (Hofer): Rückverfolgung",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.zurueckzumursprung.at/grundwerte-nachhaltigkeit/rueckverfolgung/",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-natuerlich-tellerlinsen",
+      "product": "Organic plate lentils (Ja! Natürlich, Billa)",
+      "productId": "lentils-500g",
+      "providerId": "billa",
+      "stages": [
+        {
+          "stage": "producer",
+          "actor": "Bio-Hof Fuhrmann, an organic farm in the Neusiedlersee region of Burgenland",
+          "location": "Neusiedlersee region, Burgenland, Austria",
+          "valuesNotes": "Ja! Natürlich's own product page states the lentils are grown, harvested and gently dried at this single named farm, 100% from Austria and certified organic; a separate Ja! Natürlich magazine article adds that they are grown without synthetic pesticides or fertilizers. Farm size and the grower's full name are not given.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "Ja! Natürlich: Bio-Tellerlinsen",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.janatuerlich.at/produkte/kategorie/getreide/bio-tellerlinsen/",
+              "accessed": 2026
+            },
+            {
+              "publisher": "Ja! Natürlich Magazin: Rezepte mit Linsen aus Österreich",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.janatuerlich.at/magazin/rezepte-mit-linsen-aus-oesterreich/",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "production",
+              "score": 88,
+              "note": "Certified organic lentils grown, harvested and dried at a single named farm, without synthetic pesticides or fertilizers.",
+              "sources": [
+                {
+                  "publisher": "Ja! Natürlich: Bio-Tellerlinsen",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.janatuerlich.at/produkte/kategorie/getreide/bio-tellerlinsen/",
+                  "accessed": 2026
+                },
+                {
+                  "publisher": "Ja! Natürlich Magazin: Rezepte mit Linsen aus Österreich",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.janatuerlich.at/magazin/rezepte-mit-linsen-aus-oesterreich/",
+                  "accessed": 2026
+                }
+              ]
+            },
+            {
+              "criterionId": "regional",
+              "score": 80,
+              "note": "Grown in the Neusiedlersee region of Burgenland, Austria: domestic and regionally specific, though a considerable distance from Vienna.",
+              "sources": [
+                {
+                  "publisher": "Ja! Natürlich: Bio-Tellerlinsen",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.janatuerlich.at/produkte/kategorie/getreide/bio-tellerlinsen/",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "processing",
+          "actor": "Dried on-site at Bio-Hof Fuhrmann itself",
+          "location": "Neusiedlersee region, Burgenland, Austria",
+          "valuesNotes": "The product's own description states the lentils are 'grown, harvested and gently dried' at the farm, with no separate mill or packing facility named.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "Ja! Natürlich: Bio-Tellerlinsen",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.janatuerlich.at/produkte/kategorie/getreide/bio-tellerlinsen/",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "natural",
+              "score": 80,
+              "note": "Drying happens on the growing farm itself rather than at a separate industrial facility, per the product's own description.",
+              "sources": [
+                {
+                  "publisher": "Ja! Natürlich: Bio-Tellerlinsen",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.janatuerlich.at/produkte/kategorie/getreide/bio-tellerlinsen/",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "transport",
+          "known": false,
+          "gap": "No source describes the logistics route moving these lentils from Burgenland to BILLA stores."
+        },
+        {
+          "stage": "retail",
+          "actor": "Billa, Billa Plus and Merkur supermarkets (REWE International AG)",
+          "location": "Austria-wide, including Vienna",
+          "valuesNotes": "Ja! Natürlich is REWE's own organic private label, sold through REWE's own store banners.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "Wikipedia",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://de.wikipedia.org/wiki/Ja!_Nat%C3%BCrlich",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "ownership",
+              "score": 25,
+              "note": "Sold through REWE International AG's own store banners, a large multinational-linked retail group, which scores low on this criterion's preference for smaller and cooperative structures.",
+              "sources": [
+                {
+                  "publisher": "Wikipedia",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://de.wikipedia.org/wiki/Ja!_Nat%C3%BCrlich",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "billa-bio-kichererbsen",
+      "product": "Organic canned chickpeas (BILLA Bio, Billa)",
+      "productId": "chickpeas-400g",
+      "providerId": "billa",
+      "stages": [
+        {
+          "stage": "producer",
+          "actor": "Italian chickpea farms; BILLA's own product page lists only 'Produktionsland: Italien' with EU-organic certification, no region or grower named",
+          "location": "Italy",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "BILLA Online Shop (BILLA Bio Kichererbsen)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://shop.billa.at/produkte/billa-bio-kichererbsen-00446837",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "production",
+              "score": 60,
+              "note": "Certified organic (EU organic farming logo) but with no region, farm or grower specificity beyond the country of production.",
+              "sources": [
+                {
+                  "publisher": "BILLA Online Shop (BILLA Bio Kichererbsen)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://shop.billa.at/produkte/billa-bio-kichererbsen-00446837",
+                  "accessed": 2026
+                }
+              ]
+            },
+            {
+              "criterionId": "regional",
+              "score": 30,
+              "note": "Imported from Italy: within the EU, but not Austrian domestic production.",
+              "sources": [
+                {
+                  "publisher": "BILLA Online Shop (BILLA Bio Kichererbsen)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://shop.billa.at/produkte/billa-bio-kichererbsen-00446837",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "processing",
+          "known": false,
+          "gap": "No source names the canning/rehydration facility for these chickpeas between Italian farms and BILLA stores; the ingredient list names only chickpeas, water and salt, with no processor identified."
+        },
+        {
+          "stage": "transport",
+          "known": false,
+          "gap": "No source describes the logistics route moving these chickpeas from Italy to BILLA stores."
+        },
+        {
+          "stage": "retail",
+          "actor": "BILLA supermarkets (REWE International AG)",
+          "location": "Austria-wide, including Vienna",
+          "valuesNotes": "Sold through BILLA's own store network as part of its organic private label.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "BILLA Online Shop (BILLA Bio Kichererbsen)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://shop.billa.at/produkte/billa-bio-kichererbsen-00446837",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "ownership",
+              "score": 25,
+              "note": "Sold through REWE International AG's own store banners, a large multinational-linked retail group.",
+              "sources": [
+                {
+                  "publisher": "BILLA Online Shop (BILLA Bio Kichererbsen)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://shop.billa.at/produkte/billa-bio-kichererbsen-00446837",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ja-natuerlich-bio-eier",
+      "product": "Organic eggs (Ja! Natürlich, Billa)",
+      "productId": "eggs-10",
+      "providerId": "billa",
+      "stages": [
+        {
+          "stage": "producer",
+          "actor": "Austrian organic egg farms exclusively; each egg is stamped with the supplying farm's individual LFBIS (Landwirtschaftliche Betriebs-Informationssystem) number immediately after collection, giving per-egg farm traceability",
+          "location": "Austria (nationwide network; no single farm named for this product)",
+          "valuesNotes": "Ja! Natürlich's own magazine article states every egg comes exclusively from Austrian organic farms and must be individually stamped with its farm's LFBIS number before it may enter a packing facility; hens are fed organic feed including bio-maize plus foraged worms, herbs and grass, and the article states the hens' brother chicks are raised rather than culled. The BILLA product page separately confirms 'aus Österreich' origin, generous outdoor access (Auslauf) and organically produced feed from Austria, with certification numbers AT-41929-EG and AT-BIO-902.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "Ja! Natürlich Magazin: Wie ist ein Bio-Ei zu erkennen?",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.janatuerlich.at/magazin/eier-kennzeichnung-woran-ist-ein-bio-ei-zu-erkennen/",
+              "accessed": 2026
+            },
+            {
+              "publisher": "BILLA Online Shop (Ja! Natürlich Bio Eier M)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://shop.billa.at/produkte/ja-natuerlich-bio-eier-m-00820829",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "production",
+              "score": 85,
+              "note": "Exclusively Austrian organic egg farms with per-egg LFBIS farm-number stamping for individual traceability, organic feed, and a stated non-culling programme for the hens' brother chicks.",
+              "sources": [
+                {
+                  "publisher": "Ja! Natürlich Magazin: Wie ist ein Bio-Ei zu erkennen?",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.janatuerlich.at/magazin/eier-kennzeichnung-woran-ist-ein-bio-ei-zu-erkennen/",
+                  "accessed": 2026
+                }
+              ]
+            },
+            {
+              "criterionId": "regional",
+              "score": 85,
+              "note": "100% Austrian sourcing confirmed by both sources, though the specific supplying farm or region is not named for this product.",
+              "sources": [
+                {
+                  "publisher": "BILLA Online Shop (Ja! Natürlich Bio Eier M)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://shop.billa.at/produkte/ja-natuerlich-bio-eier-m-00820829",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "processing",
+          "known": false,
+          "gap": "No source names or locates the specific Packstelle (grading and packing facility) that receives, grades and packs these eggs; only that unstamped eggs may not enter it."
+        },
+        {
+          "stage": "transport",
+          "known": false,
+          "gap": "No source describes the logistics route from the supplying farms to the Packstelle, or from there to BILLA stores."
+        },
+        {
+          "stage": "retail",
+          "actor": "BILLA supermarkets (REWE International AG)",
+          "location": "Austria-wide, including Vienna",
+          "valuesNotes": "Ja! Natürlich is REWE's own organic private label, sold through REWE's own store banners.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "BILLA Online Shop (Ja! Natürlich Bio Eier M)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://shop.billa.at/produkte/ja-natuerlich-bio-eier-m-00820829",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "ownership",
+              "score": 25,
+              "note": "Sold through REWE International AG's own store banners, a large multinational-linked retail group.",
+              "sources": [
+                {
+                  "publisher": "BILLA Online Shop (Ja! Natürlich Bio Eier M)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://shop.billa.at/produkte/ja-natuerlich-bio-eier-m-00820829",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "billa-genusswelt-olivenoel-kreta",
+      "product": "Extra virgin olive oil, Chania PGI (BILLA Genusswelt, Billa)",
+      "productId": "olive-oil-500ml",
+      "providerId": "billa",
+      "stages": [
+        {
+          "stage": "producer",
+          "actor": "Olive groves within the Protected Geographical Indication (g.g.A./PGI) zone of Chania, Crete, Greece; the specific grove or producer cooperative is not named",
+          "location": "Chania, Crete, Greece",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "BILLA Online Shop (BILLA Genusswelt Olivenöl Kreta)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://shop.billa.at/produkte/billa-genusswelt-olivenoel-kreta-00780303",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "production",
+              "score": 65,
+              "note": "PGI-protected regional designation (Chania, Crete) guarantees geographic origin and first-grade mechanical extraction, but no individual grove, cooperative or organic certification is confirmed for this product.",
+              "sources": [
+                {
+                  "publisher": "BILLA Online Shop (BILLA Genusswelt Olivenöl Kreta)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://shop.billa.at/produkte/billa-genusswelt-olivenoel-kreta-00780303",
+                  "accessed": 2026
+                }
+              ]
+            },
+            {
+              "criterionId": "regional",
+              "score": 20,
+              "note": "Imported from Crete, Greece: within the EU, but a long distance from Austria with no domestic content.",
+              "sources": [
+                {
+                  "publisher": "BILLA Online Shop (BILLA Genusswelt Olivenöl Kreta)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://shop.billa.at/produkte/billa-genusswelt-olivenoel-kreta-00780303",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "processing",
+          "actor": "Mechanical cold extraction within the PGI Chania zone (specific mill not named)",
+          "location": "Chania, Crete, Greece",
+          "valuesNotes": "The product is described as 'erste Güteklasse...durch mechanische Verfahren' (first grade, obtained through mechanical processes), consistent with extra-virgin PGI requirements, but no specific press or mill is named.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "BILLA Online Shop (BILLA Genusswelt Olivenöl Kreta)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://shop.billa.at/produkte/billa-genusswelt-olivenoel-kreta-00780303",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "natural",
+              "score": 70,
+              "note": "First-grade extra virgin olive oil obtained through mechanical extraction only, per the PGI designation and the product's own description; no solvent extraction indicated.",
+              "sources": [
+                {
+                  "publisher": "BILLA Online Shop (BILLA Genusswelt Olivenöl Kreta)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://shop.billa.at/produkte/billa-genusswelt-olivenoel-kreta-00780303",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "transport",
+          "known": false,
+          "gap": "No source describes the shipping route or logistics operator moving this oil from Crete to Austria."
+        },
+        {
+          "stage": "retail",
+          "actor": "BILLA supermarkets (REWE International AG)",
+          "location": "Austria-wide, including Vienna",
+          "valuesNotes": "Sold through BILLA's own store network as part of its 'Genusswelt' premium private-label range.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "BILLA Online Shop (BILLA Genusswelt Olivenöl Kreta)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://shop.billa.at/produkte/billa-genusswelt-olivenoel-kreta-00780303",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "ownership",
+              "score": 25,
+              "note": "Sold through REWE International AG's own store banners, a large multinational-linked retail group.",
+              "sources": [
+                {
+                  "publisher": "BILLA Online Shop (BILLA Genusswelt Olivenöl Kreta)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://shop.billa.at/produkte/billa-genusswelt-olivenoel-kreta-00780303",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "billa-sonnenblumenoel",
+      "product": "Sunflower oil (BILLA immer gut, Billa)",
+      "productId": "sunflower-oil-1l",
+      "providerId": "billa",
+      "stages": [
+        {
+          "stage": "producer",
+          "actor": "Austrian sunflower growers; BILLA's own product page states the oil is made from '100% österreichischen Sonnenblumen' but does not name a region or grower",
+          "location": "Austria (region unspecified for this product)",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "BILLA Online Shop (BILLA Sonnenblumenöl)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://shop.billa.at/produkte/billa-sonnenblumenoel-00918428",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "production",
+              "score": 55,
+              "note": "100% Austrian sunflowers per the product's own claim, though no organic certification, region or grower is stated (this is BILLA's conventional 'immer gut' value line, not an organic line).",
+              "sources": [
+                {
+                  "publisher": "BILLA Online Shop (BILLA Sonnenblumenöl)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://shop.billa.at/produkte/billa-sonnenblumenoel-00918428",
+                  "accessed": 2026
+                }
+              ]
+            },
+            {
+              "criterionId": "regional",
+              "score": 75,
+              "note": "Grown and pressed entirely within Austria per the product's own claims, though without regional specificity below the country level.",
+              "sources": [
+                {
+                  "publisher": "BILLA Online Shop (BILLA Sonnenblumenöl)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://shop.billa.at/produkte/billa-sonnenblumenoel-00918428",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "processing",
+          "actor": "Pressed and bottled in Austria (specific mill not named)",
+          "location": "Austria",
+          "valuesNotes": "The product page states 'In Österreich hergestellt' (manufactured in Austria) and carries the AMA-Gütesiegel Austrian quality seal, but no specific pressing facility is named.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "BILLA Online Shop (BILLA Sonnenblumenöl)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://shop.billa.at/produkte/billa-sonnenblumenoel-00918428",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "stewardship",
+              "score": 55,
+              "note": "Domestic Austrian processing under the AMA quality seal, though the specific facility and its practices are not disclosed.",
+              "sources": [
+                {
+                  "publisher": "BILLA Online Shop (BILLA Sonnenblumenöl)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://shop.billa.at/produkte/billa-sonnenblumenoel-00918428",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "transport",
+          "known": false,
+          "gap": "No source describes the logistics route from Austrian sunflower farms to the pressing facility, or from there to BILLA stores."
+        },
+        {
+          "stage": "retail",
+          "actor": "BILLA supermarkets (REWE International AG)",
+          "location": "Austria-wide, including Vienna",
+          "valuesNotes": "Sold through BILLA's own store network as part of its conventional value-tier private label.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "BILLA Online Shop (BILLA Sonnenblumenöl)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://shop.billa.at/produkte/billa-sonnenblumenoel-00918428",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "ownership",
+              "score": 25,
+              "note": "Sold through REWE International AG's own store banners, a large multinational-linked retail group.",
+              "sources": [
+                {
+                  "publisher": "BILLA Online Shop (BILLA Sonnenblumenöl)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://shop.billa.at/produkte/billa-sonnenblumenoel-00918428",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voeslauer-mineralwasser",
+      "product": "Natural mineral water, carbonated (Vöslauer, Billa)",
+      "productId": "mineral-water-1-5l",
+      "providerId": "billa",
+      "stages": [
+        {
+          "stage": "producer",
+          "actor": "Vöslauer's own artesian spring at Bad Vöslau, tapped at a depth of 660 metres",
+          "location": "Bad Vöslau, Lower Austria, Austria",
+          "valuesNotes": "Per Vöslauer's own site, the water falls as rain and snow in the Rax/Schneeberg foothills, sinks over 2,000 metres, dissolves minerals from the rock over a roughly 15,000-year journey, and rises artesically (under its own pressure, with no pumping) at Bad Vöslau; the spring has been captured and used since 1825, when Beethoven's physician Dr. Malfatti von Monteregio first formalised it.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "Vöslauer Mineralwasser: Unser Ursprung",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.voeslauer.com/de/ursprungsquelle/unser-ursprung",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "natural",
+              "score": 90,
+              "note": "Water rises artesically under its own pressure with no pumping required, naturally filtered over roughly 15,000 years through Alpine rock layers.",
+              "sources": [
+                {
+                  "publisher": "Vöslauer Mineralwasser: Unser Ursprung",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.voeslauer.com/de/ursprungsquelle/unser-ursprung",
+                  "accessed": 2026
+                }
+              ]
+            },
+            {
+              "criterionId": "regional",
+              "score": 95,
+              "note": "Bottled at a single named Austrian spring (Bad Vöslau, Lower Austria), the shortest possible sourcing distance for this product category.",
+              "sources": [
+                {
+                  "publisher": "Vöslauer Mineralwasser: Unser Ursprung",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.voeslauer.com/de/ursprungsquelle/unser-ursprung",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "processing",
+          "actor": "Vöslauer Mineralwasser GmbH, bottling directly at the source",
+          "location": "Bad Vöslau, Lower Austria, Austria",
+          "valuesNotes": "Vöslauer has bottled directly at the source for around 80 years, with continuous testing in its own laboratory. The company is a subsidiary of the Ottakringer Group ('die Ottakringer Familiengruppe'), a family-owned Austrian beverage holding that also owns Ottakringer Brauerei; Vöslauer itself employs around 200 people and holds roughly 40% of the Austrian mineral water market, exporting about 23% of production.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "Vöslauer Mineralwasser: Unser Ursprung",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.voeslauer.com/de/ursprungsquelle/unser-ursprung",
+              "accessed": 2026
+            },
+            {
+              "publisher": "Ottakringer Getränke AG (Konzern-Website)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://www.ottakringerkonzern.com/tochterunternehmen/voeslauer-mineralwasser",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "ownership",
+              "score": 55,
+              "note": "An Austrian family-owned beverage group (Ottakringer) rather than a multinational, though Vöslauer itself is a substantial company with roughly 40% domestic market share, not a small independent bottler.",
+              "sources": [
+                {
+                  "publisher": "Ottakringer Getränke AG (Konzern-Website)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://www.ottakringerkonzern.com/tochterunternehmen/voeslauer-mineralwasser",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stage": "transport",
+          "known": false,
+          "gap": "No source describes the logistics moving bottled water from Bad Vöslau to BILLA stores."
+        },
+        {
+          "stage": "retail",
+          "actor": "BILLA supermarkets (REWE International AG)",
+          "location": "Austria-wide, including Vienna",
+          "valuesNotes": "The BILLA product page confirms Vöslauer Prickelnd is sold as an Austrian-origin product ('aus Österreich') through BILLA's online shop.",
+          "known": true,
+          "sources": [
+            {
+              "publisher": "BILLA Online Shop (Vöslauer Prickelnd)",
+              "year": 2026,
+              "tier": "C",
+              "url": "https://shop.billa.at/produkte/voeslauer-prickelnd-00769495",
+              "accessed": 2026
+            }
+          ],
+          "stageRatings": [
+            {
+              "criterionId": "ownership",
+              "score": 25,
+              "note": "Sold through REWE International AG's own store banners, a large multinational-linked retail group.",
+              "sources": [
+                {
+                  "publisher": "BILLA Online Shop (Vöslauer Prickelnd)",
+                  "year": 2026,
+                  "tier": "C",
+                  "url": "https://shop.billa.at/produkte/voeslauer-prickelnd-00769495",
+                  "accessed": 2026
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "euLegislation": {
+    "summary": "EU law increasingly requires companies to trace who actually grows, processes and moves their food, chiefly through the Corporate Sustainability Due Diligence Directive (CSDDD, Directive 2024/1760, in force since July 2024) and the EU Deforestation Regulation (EUDR). Both were substantially narrowed by the Commission's 2025 'Omnibus' simplification package: CSDDD's Omnibus I amendments, finalised as Directive (EU) 2026/470 (in force 18 March 2026), cut the directive's company scope by roughly 70 percent to firms with over 5,000 employees and EUR 1.5 billion turnover, dropped the mandatory climate transition plan and the EU-wide harmonised civil liability rule, and pushed first compliance to 2029. EUDR was separately postponed a second time under Regulation (EU) 2025/2650, moving its main application date to 30 December 2026 for most operators and 30 June 2027 for micro and small ones, with lighter filing duties for downstream traders. Supporters call this cutting disproportionate paperwork on smaller operators; human-rights and environmental groups call the CSDDD change a 'gutting' of corporate accountability. For chains like the ones above, this means the traceability shown here still rests on each retailer's own voluntary program, such as REWE's organic-partnership standard or Hofer's 'Prüf Nach!' database, rather than on any EU-mandated audit trail. (The Commission's CSDDD overview page is undated; accessed 2026.)",
+    "sources": [
+      {
+        "publisher": "European Commission (Corporate sustainability due diligence)",
+        "year": 2026,
+        "tier": "A",
+        "url": "https://commission.europa.eu/topics/business-and-industry/doing-business-eu/sustainability-due-diligence-responsible-business/corporate-sustainability-due-diligence_en",
+        "accessed": 2026
+      },
+      {
+        "publisher": "European Commission, Access2Markets",
+        "year": 2026,
+        "tier": "A",
+        "url": "https://trade.ec.europa.eu/access-to-markets/en/news/delay-until-december-2026-and-other-developments-implementation-eudr-regulation"
+      },
+      {
+        "publisher": "Business & Human Rights Resource Centre",
+        "year": 2026,
+        "accessed": 2026,
+        "tier": "B",
+        "url": "https://www.business-humanrights.org/en/latest-news/csddd-omnibus/"
+      }
+    ]
+  }
+}

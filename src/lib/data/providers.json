@@ -1,0 +1,977 @@
+[
+  {
+    "id": "adamah",
+    "name": "Adamah BioKistl",
+    "category": "farm-box",
+    "url": "https://www.adamah.at/BioKistl",
+    "model": "Weekly organic vegetable and fruit box from the Zoubek family's Marchfeld farm, customized online each week and delivered to the door.",
+    "vienna": {
+      "delivery": true,
+      "pickup": false,
+      "note": "Daily home delivery across all districts of Vienna, free above 35 euros; delivered within the city by the cargo-bike courier Heavy Pedals."
+    },
+    "ratings": [
+      {
+        "criterionId": "ownership",
+        "score": 78,
+        "confidence": 0.7,
+        "note": "Family-owned since 1997 by Sigrid and Gerhard Zoubek, now bringing in the next generation; grown into a larger production company (ADAMAH BioHof Produktions-GmbH) rather than staying a small holding. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "ADAMAH BioHof",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.adamah.at/BioKistl",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "production",
+        "score": 88,
+        "confidence": 0.8,
+        "note": "Certified organic (Bio Austria) farm on about 100 hectares in the Marchfeld, growing its own vegetables and fruit and sourcing the rest from certified organic partner farms. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "BIO AUSTRIA",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.bio-austria.at/biobauer/adamah/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "climate",
+        "score": 70,
+        "confidence": 0.55,
+        "note": "In-city delivery is by cargo bike, cutting last-mile car trips, and core produce is regional Marchfeld organic; the box also includes goods from more than 100 partner suppliers further afield, and no published carbon footprint was found for the service as a whole. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "ADAMAH BioHof",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.adamah.at/UnserLiefergebiet",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "reuse",
+        "score": 82,
+        "confidence": 0.7,
+        "note": "Produce is delivered in reusable, returnable deposit crates rather than disposable packaging, with the stated aim of using as little packaging material as possible. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Zero Waste Austria",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.zerowasteaustria.at/verpackungsfrei-einkaufen-mit-dem-biokistl.html",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "price",
+        "score": 42,
+        "confidence": 0.55,
+        "note": "Consistently reported as somewhat more expensive than a regular supermarket shop; customers weigh the premium against quality, traceability, and fewer shopping trips. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Herold Blog",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.herold.at/blog/biokistl/",
+            "accessed": 2026
+          }
+        ]
+      }
+    ],
+    "summary": "Adamah BioKistl is Vienna's most established organic vegetable box, grown on the Zoubek family's own Marchfeld farm and delivered daily by cargo bike. It costs more than supermarket shopping, but its produce is traceably organic and largely regional."
+  },
+  {
+    "id": "rita-bringts",
+    "name": "RITA bringt's",
+    "category": "farm-box",
+    "url": "https://www.ritabringts.at/",
+    "model": "Daily-changing vegetarian and vegan organic meal delivery, ordered online by 4pm the day before and delivered fresh by cargo bike the next morning.",
+    "vienna": {
+      "delivery": true,
+      "pickup": false,
+      "note": "Delivers to districts 1-10, 12, 15, 16 and 20 by cargo bike between 10:00 and 12:00, no delivery fee."
+    },
+    "ratings": [
+      {
+        "criterionId": "production",
+        "score": 80,
+        "confidence": 0.7,
+        "note": "Cooks with 100% certified organic ingredients, sourced as locally as possible. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "RITA bringt's",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.ritabringts.at/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "climate",
+        "score": 78,
+        "confidence": 0.6,
+        "note": "All deliveries are made within Vienna by cargo bike, avoiding van or car trips for the last mile; no published carbon figures beyond that were found. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Lebensviertel Stuwerviertel",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.lebensviertel.at/rita-bringts/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "regional",
+        "score": 68,
+        "confidence": 0.5,
+        "note": "Ingredients are sourced from organic agriculture, preferably from the surrounding region, though the exact regional-sourcing share is not published. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Stuwerviertel Einkaufsstraßenverein",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.stuwerviertel.at/rita-bringts/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "natural",
+        "score": 75,
+        "confidence": 0.55,
+        "note": "Meals are freshly cooked to order each day from 100% certified organic ingredients rather than assembled from processed convenience components. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "RITA bringt's",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.ritabringts.at/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "price",
+        "score": 45,
+        "confidence": 0.45,
+        "note": "No published per-portion price was found; the ÖGB member-discount portal lists a negotiated discount for RITA bringt's, suggesting pricing above budget catering, typical for a fully organic daily-menu delivery. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "ÖGB Preisvorteil",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://preisvorteil.oegb.at/eintrag/vorteile/essen_trinken/wien/ritabringts/",
+            "accessed": 2026
+          }
+        ]
+      }
+    ],
+    "summary": "RITA bringt's cooks a changing vegetarian and vegan organic menu fresh each day and delivers it across central Vienna by cargo bike. It sits closer to organic catering than a raw-produce box, at a price that is not published but appears to carry the usual organic premium."
+  },
+  {
+    "id": "karmelitermarkt",
+    "name": "Karmelitermarkt Bauernmarkt",
+    "category": "farmers-market",
+    "url": "https://www.wien.gv.at/freizeit/einkaufen/maerkte/lebensmittel/karmelitermarkt.html",
+    "model": "City-run market in Leopoldstadt; on Fridays and Saturdays around 60 stalls become one of Vienna's largest farmers markets, with direct marketers selling seasonal produce, meat, and dairy.",
+    "vienna": {
+      "delivery": false,
+      "pickup": true,
+      "note": "In-person market only, Leopoldstadt (2nd district); the farmers-market section runs Friday and Saturday."
+    },
+    "ratings": [
+      {
+        "criterionId": "ownership",
+        "score": 88,
+        "confidence": 0.7,
+        "note": "Stalls are run by individual direct marketers and small family farms rather than a retail chain; the market grounds themselves are operated by the City of Vienna. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Stadt Wien",
+            "year": 2026,
+            "tier": "A",
+            "url": "https://www.wien.gv.at/freizeit/einkaufen/maerkte/lebensmittel/karmelitermarkt.html",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "regional",
+        "score": 85,
+        "confidence": 0.7,
+        "note": "About 60% of stalls carry organic certification, and the Friday/Saturday farmers-market section is dominated by direct marketers from the surrounding region selling regional meat, sausage, and seasonal produce. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "BIO AUSTRIA",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.bio-austria.at/biobauer/bauernmarkt-wien-karmelitermarkt/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "seasonal",
+        "score": 80,
+        "confidence": 0.6,
+        "note": "Offering from direct marketers is described as predominantly seasonal fruit and vegetables. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Stadt Wien",
+            "year": 2026,
+            "tier": "A",
+            "url": "https://www.wien.gv.at/freizeit/einkaufen/maerkte/lebensmittel/karmelitermarkt.html",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "climate",
+        "score": 72,
+        "confidence": 0.45,
+        "note": "Short supply chains from nearby producers reduce transport distance, but shoppers travel to the market themselves rather than having goods delivered; no published carbon comparison exists for this specific market. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "BIO AUSTRIA",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.bio-austria.at/biobauer/bauernmarkt-wien-karmelitermarkt/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "price",
+        "score": 65,
+        "confidence": 0.55,
+        "note": "Spot-checked farmer prices at Karmelitermarkt were comparable to nearby supermarket prices (e.g. a yellow pepper at 1.50 euros vs. 1.69 euros at the nearest supermarket), not a clear discount. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "meinbezirk.at",
+            "year": 2026,
+            "tier": "B",
+            "url": "https://www.meinbezirk.at/wien/c-regionauten-community/hinter-den-kulissen-der-wiener-bauernmaerkte_a6062001",
+            "accessed": 2026
+          }
+        ]
+      }
+    ],
+    "summary": "Karmelitermarkt is one of Vienna's largest and oldest markets, with roughly 60% organic-certified stalls and a strong Friday/Saturday farmers-market section of direct regional marketers. Prices track the supermarket rather than clearly undercutting it."
+  },
+  {
+    "id": "ochsenherz",
+    "name": "GeLa Ochsenherz",
+    "category": "neighborhood-farm",
+    "url": "https://www.ochsenherz.at/",
+    "model": "Community-supported agriculture (Solidarische Landwirtschaft): members pay a self-determined monthly contribution and collect their weekly harvest share at one of several Vienna collection points.",
+    "vienna": {
+      "delivery": false,
+      "pickup": true,
+      "note": "Vegetables are transported to Vienna twice a week to fixed collection points in the 2nd, 3rd, 4th, 8th, 10th, 15th, 17th and 23rd districts; no individual home delivery."
+    },
+    "ratings": [
+      {
+        "criterionId": "ownership",
+        "score": 95,
+        "confidence": 0.75,
+        "note": "Run as a member association (Verein) with over 300 members who co-determine the farm; members are described as jointly guaranteeing production rather than being customers, a commons-style structure. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "GeLa Ochsenherz",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.ochsenherz.at/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "production",
+        "score": 88,
+        "confidence": 0.5,
+        "note": "Biodynamic, Demeter-certified vegetable growing across around 70 varieties; Austria's first CSA, founded 2011. This source is a 2010 blog post, older than 10 years; the farm's current 2026 growing practices and Demeter status were not independently reconfirmed against a more recent source.",
+        "sources": [
+          {
+            "publisher": "Perma-Norikum",
+            "year": 2010,
+            "tier": "C",
+            "url": "https://permanorikum.wordpress.com/2010/12/16/ochsenherz_gaertnerhof/"
+          }
+        ]
+      },
+      {
+        "criterionId": "regional",
+        "score": 90,
+        "confidence": 0.7,
+        "note": "Farm is in Gänserndorf, about 30km from Vienna; the CSA model is explicitly built around a regional, member-guaranteed vegetable supply distributed to fixed Vienna collection points rather than shipped further. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Umweltberatung",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.umweltberatung.at/csa-landwirtschaft-nah-fair-und-frisch",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "climate",
+        "score": 82,
+        "confidence": 0.55,
+        "note": "Biodynamic farming avoids synthetic inputs, and produce travels only twice weekly in bulk to fixed collection points rather than via individual home-delivery trips; no formal carbon footprint has been published. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "GeLa Ochsenherz",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.ochsenherz.at/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "price",
+        "score": 55,
+        "confidence": 0.5,
+        "note": "A full harvest share (about 1/300th of the harvest, roughly what an adult eating mostly vegetables daily needs) cost 121 euros per month according to a 2020 membership document; members set their own contribution based on means, and current pricing may differ from this figure.",
+        "sources": [
+          {
+            "publisher": "GeLa Ochsenherz",
+            "year": 2020,
+            "tier": "C",
+            "url": "https://www.ochsenherz.at/wordpress/wp-content/uploads/2020/02/2020-Anmeldung-freie-EntnahmeKistl_zweiseitig.pdf"
+          }
+        ]
+      }
+    ],
+    "summary": "Ochsenherz is Austria's first CSA, a biodynamic Demeter grower near Gänserndorf run as a members' association rather than a business. Members share the harvest and its risk, collecting weekly at fixed points across Vienna."
+  },
+  {
+    "id": "moehrengasse",
+    "name": "FoodCoop Möhrengasse",
+    "category": "neighborhood-farm",
+    "url": "https://moehrengasse.at/foodcoop.html",
+    "model": "Self-organized buying collective: around 20 active members order directly from regional producers together, cutting out wholesalers, and pick up their share at the coop's Leopoldstadt space.",
+    "vienna": {
+      "delivery": false,
+      "pickup": true,
+      "note": "Pickup only at Scholzgasse 13, 1020 Wien (Leopoldstadt); weekly member meeting (\"Möhrenkränzchen\") Tuesdays 18:00-20:00."
+    },
+    "ratings": [
+      {
+        "criterionId": "ownership",
+        "score": 96,
+        "confidence": 0.7,
+        "note": "Run entirely by its roughly 20 active members as a non-profit cooperative; there is no owning company, wholesaler, or intermediary between members and producers.",
+        "sources": [
+          {
+            "publisher": "FoodCoops Österreich",
+            "year": 2025,
+            "tier": "C",
+            "url": "https://foodcoops.at/2025/02/11/mohrengasse-2/"
+          }
+        ]
+      },
+      {
+        "criterionId": "regional",
+        "score": 88,
+        "confidence": 0.65,
+        "note": "Deliberately avoids wholesalers and orders directly from regional producers the coop actively recruits. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Möhrengasse FoodCoop",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://moehrengasse.at/foodcoop.html",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "climate",
+        "score": 75,
+        "confidence": 0.45,
+        "note": "Bulk collective ordering direct from regional farms replaces many individual supermarket trips with one shared pickup, though the coop publishes no carbon accounting. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "FoodCoops Österreich",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://foodcoops.at/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "price",
+        "score": 55,
+        "confidence": 0.55,
+        "note": "Reporting on Vienna foodcoops is explicit that cutting out the middleman does not automatically mean cheaper prices than the supermarket; it depends on the product and producer, though negotiated prices often secure farmers a fair income and sometimes benefit members too. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "wien.ORF.at",
+            "year": 2026,
+            "tier": "B",
+            "url": "https://wien.orf.at/stories/3196169/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "stewardship",
+        "score": 78,
+        "confidence": 0.5,
+        "note": "Stated purpose is fair, direct relationships with regional producers rather than profit extraction; part of the nationwide FoodCoops Österreich network of self-managed, non-profit food communities. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "FoodCoops Österreich",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://foodcoops.at/",
+            "accessed": 2026
+          }
+        ]
+      }
+    ],
+    "summary": "Möhrengasse is a small, member-run food cooperative in Leopoldstadt that orders directly from regional producers, avoiding wholesalers entirely. It trades convenience and guaranteed savings for closer producer relationships and full member self-organization."
+  },
+  {
+    "id": "gurkerl",
+    "name": "Gurkerl.at",
+    "category": "supermarket-delivery",
+    "url": "https://www.gurkerl.at/",
+    "model": "Online supermarket majority-invested by the Czech e-grocery group Rohlik, offering about 9,000 products with same-day and 15-60 minute delivery windows from a Vienna warehouse.",
+    "vienna": {
+      "delivery": true,
+      "pickup": false,
+      "note": "Delivers across Vienna and surrounding areas from its own warehouse; no in-person pickup point."
+    },
+    "ratings": [
+      {
+        "criterionId": "ownership",
+        "score": 30,
+        "confidence": 0.6,
+        "note": "About 7 million euros was invested by the Czech e-grocery group Rohlik into the Vienna warehouse; Gurkerl.at is a corporate online supermarket, not an independent or cooperative retailer.",
+        "sources": [
+          {
+            "publisher": "Fruchtportal / Supermarktblog",
+            "year": 2021,
+            "tier": "B",
+            "url": "https://www.fruchtportal.de/artikel/supermarktblog-wie-rohlik-mit-gurkerlat-in-wien-zum-liefer-marktfhrer-werden-will/047842"
+          }
+        ]
+      },
+      {
+        "criterionId": "production",
+        "score": 45,
+        "confidence": 0.55,
+        "note": "About 20 percent of its roughly 9,000 products are organic quality, from about 450 suppliers; the bulk of the range is conventional supermarket assortment.",
+        "sources": [
+          {
+            "publisher": "oe24.at",
+            "year": 2025,
+            "tier": "B",
+            "url": "https://www.oe24.at/oesterreich/chronik/wien/online-supermarkt-gurkerl-auf-erfolgskurs-in-wien/634261593"
+          }
+        ]
+      },
+      {
+        "criterionId": "climate",
+        "score": 55,
+        "confidence": 0.45,
+        "note": "Began expanding its delivery fleet with e-cars and e-bikes alongside CNG vehicles from autumn 2021, moving away from a purely fossil-fuel fleet; the current fleet mix was not confirmed for 2026.",
+        "sources": [
+          {
+            "publisher": "REGAL",
+            "year": 2021,
+            "tier": "B",
+            "url": "https://regal.at/news/2021/09/gurkerl-at-flotte-und-lieferzeiten-erweitert"
+          }
+        ]
+      },
+      {
+        "criterionId": "regional",
+        "score": 40,
+        "confidence": 0.45,
+        "note": "Markets a \"günstig gurkerln\" local-and-fresh angle, but as a general online supermarket its overall regional-sourcing share is not published beyond the organic-product subset. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Gurkerl.at",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.gurkerl.at/thema/guenstig-gurkerln?_ref=hp",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "price",
+        "score": 62,
+        "confidence": 0.6,
+        "note": "Independent spot checks found prices in line with REWE-tier supermarkets like BILLA rather than discounters, with a daily price-matching promise on about 300 \"Gurkerl-günstig\" items so they are not pricier than physical stores. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "trendingtopics.eu",
+            "year": 2026,
+            "tier": "B",
+            "url": "https://www.trendingtopics.eu/gurkerl-online-supermarkt-test/",
+            "accessed": 2026
+          }
+        ]
+      }
+    ],
+    "summary": "Gurkerl.at is a fast, Rohlik-backed online supermarket delivering across Vienna within the hour. Prices track mainstream supermarkets and only a fifth of its range is organic, so it functions as convenience infrastructure rather than a values-led alternative."
+  },
+  {
+    "id": "hofer-roksh",
+    "name": "Hofer Lieferservice (via Roksh)",
+    "category": "supermarket-delivery",
+    "url": "https://www.hofer.at/de/hilfe-und-kontakt/fragen-und-antworten/faq.was-ist-roksh-und-warum-laeuft-der-lieferservice-ueber-sie.000010781.html",
+    "model": "Personal shoppers from partner service Roksh buy the order in a Vienna Hofer store and deliver it, with same-day express windows or next-day delivery.",
+    "vienna": {
+      "delivery": true,
+      "pickup": false,
+      "note": "Delivery only, minimum order 39 euros, delivery fee 2.90-6.90 euros; no Hofer click-and-collect in Vienna."
+    },
+    "ratings": [
+      {
+        "criterionId": "ownership",
+        "score": 42,
+        "confidence": 0.6,
+        "note": "Hofer KG is part of the Aldi Süd group, which is wholly owned by Albrecht family foundations (the Siepmann Foundation holds 75%); a large family-foundation conglomerate rather than a public corporation or a local independent business.",
+        "sources": [
+          {
+            "publisher": "trend.at",
+            "year": 2022,
+            "tier": "B",
+            "url": "https://www.trend.at/unternehmensprofile/hofer-kg"
+          }
+        ]
+      },
+      {
+        "criterionId": "production",
+        "score": 42,
+        "confidence": 0.5,
+        "note": "Range includes Hofer's own organic private-label lines (\"Zurück zum Ursprung\", since 2006) alongside conventional discount groceries; the delivery assortment is a curated subset of about 3,000 items from the full store.",
+        "sources": [
+          {
+            "publisher": "logistik-express.com",
+            "year": 2021,
+            "tier": "B",
+            "url": "https://www.logistik-express.com/neu-bei-hofer-in-wien-lebensmittel-online-bestellen-und-nach-hause-liefern-lassen/"
+          }
+        ]
+      },
+      {
+        "criterionId": "climate",
+        "score": 45,
+        "confidence": 0.45,
+        "note": "Delivery is fulfilled per order by a personal shopper from a Vienna store rather than from a centralized warehouse; no published fleet or emissions data was found for this model. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "HOFER",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.hofer.at/de/hilfe-und-kontakt/fragen-und-antworten/faq.was-ist-roksh-und-warum-laeuft-der-lieferservice-ueber-sie.000010781.html",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "regional",
+        "score": 45,
+        "confidence": 0.45,
+        "note": "Assortment is the standard Hofer Vienna store range, which includes some Austrian private-label organic lines but is not marketed as regionally curated.",
+        "sources": [
+          {
+            "publisher": "ORF Wien",
+            "year": 2021,
+            "tier": "B",
+            "url": "https://wien.orf.at/stories/3130116/"
+          }
+        ]
+      },
+      {
+        "criterionId": "price",
+        "score": 78,
+        "confidence": 0.6,
+        "note": "Hofer is Austria's hard-discount chain and this service delivers at normal Hofer store prices plus a flat delivery fee (2.90-6.90 euros) with a 39-euro minimum order, cheaper on the groceries themselves than REWE-tier or premium delivery services. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "HOFER",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.hofer.at/de/hilfe-und-kontakt/fragen-und-antworten/faq.was-ist-roksh-und-warum-laeuft-der-lieferservice-ueber-sie.000010781.html",
+            "accessed": 2026
+          }
+        ]
+      }
+    ],
+    "summary": "Hofer's Roksh-run delivery brings Aldi Süd's hard-discount prices to the door via a personal-shopper model. It is the cheapest delivery option researched here, but its regional and organic offering is limited to Hofer's existing private-label lines."
+  },
+  {
+    "id": "billa-click-collect",
+    "name": "BILLA Click & Collect",
+    "category": "click-collect",
+    "url": "https://shop.billa.at/service/ihre-erste-bestellung",
+    "model": "Order groceries online at shop.billa.at and collect the order at a chosen BILLA or BILLA Plus store; BILLA discontinued home delivery from its own online shop in favor of this model.",
+    "vienna": {
+      "delivery": false,
+      "pickup": true,
+      "note": "Pickup at participating BILLA or BILLA Plus stores across Vienna; home delivery from the BILLA online shop has been discontinued (a separate BILLA NOW convenience range is delivered through foodora)."
+    },
+    "ratings": [
+      {
+        "criterionId": "ownership",
+        "score": 25,
+        "confidence": 0.7,
+        "note": "BILLA is wholly owned by REWE International Beteiligungs GmbH, itself part of Germany's REWE Group; one of roughly 4,000 REWE International stores across Austria and Central/Southeast Europe. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Handelsverband",
+            "year": 2026,
+            "tier": "B",
+            "url": "https://www.handelsverband.at/mitglieder/unsere-mitglieder/detail/rewe-international-ag/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "production",
+        "score": 45,
+        "confidence": 0.5,
+        "note": "Sells own-brand organic lines (\"BILLA Bio\", \"Natürlich für uns\") alongside a large majority of conventional branded groceries. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "BILLA Online Shop",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://shop.billa.at/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "climate",
+        "score": 42,
+        "confidence": 0.45,
+        "note": "Click and collect removes the delivery-van trip but still requires the customer's own trip to the store, similar to ordinary shopping; BILLA publishes no specific carbon comparison for this service. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "BILLA Online Shop",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://shop.billa.at/service/lieferung",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "regional",
+        "score": 38,
+        "confidence": 0.45,
+        "note": "Some Austrian-origin and regional lines are stocked, but as a national supermarket chain the bulk of the range is not regionally sourced or marketed as such. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "BILLA Online Shop",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://shop.billa.at/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "price",
+        "score": 45,
+        "confidence": 0.55,
+        "note": "As a mainstream Austrian supermarket chain, BILLA sits in the mid-to-premium price band; AK price monitoring has repeatedly found branded groceries in Austria, sold through chains like BILLA, priced well above identical German products.",
+        "sources": [
+          {
+            "publisher": "Arbeiterkammer",
+            "year": 2024,
+            "tier": "A",
+            "url": "https://www.arbeiterkammer.at/marken-lebensmittel"
+          }
+        ]
+      }
+    ],
+    "summary": "BILLA's home delivery has been discontinued; shoppers now order online and collect in-store. It remains a conventional REWE-owned supermarket chain, useful for convenience but not a values-aligned pick beyond its organic own-brand lines."
+  },
+  {
+    "id": "too-good-to-go",
+    "name": "Too Good To Go",
+    "category": "food-rescue",
+    "url": "https://www.toogoodtogo.com/de-at",
+    "model": "App-based marketplace where participating shops, cafes, and restaurants sell surplus food as a surprise \"Magic Bag\" at a reduced price shortly before it would otherwise be thrown out.",
+    "vienna": {
+      "delivery": false,
+      "pickup": true,
+      "note": "Pickup at the partner business's own location within a set collection window; over 7,500 partner businesses across Austria, more than 4 million bags saved in Vienna since 2019."
+    },
+    "ratings": [
+      {
+        "criterionId": "stewardship",
+        "score": 85,
+        "confidence": 0.7,
+        "note": "Certified B Corporation, re-accredited in early 2024 with a score of 93.4, meaning it is independently audited against social and environmental standards.",
+        "sources": [
+          {
+            "publisher": "B Lab (bcorporation.net)",
+            "year": 2024,
+            "tier": "B",
+            "url": "https://www.bcorporation.net/en-us/find-a-b-corp/company/too-good-to-go-ap-s/"
+          }
+        ]
+      },
+      {
+        "criterionId": "ownership",
+        "score": 55,
+        "confidence": 0.5,
+        "note": "A Danish for-profit company (not a cooperative or nonprofit) but structured as a certified B Corp with a stated social mission, rather than a conventional shareholder-first retailer.",
+        "sources": [
+          {
+            "publisher": "B Lab (bcorporation.net)",
+            "year": 2024,
+            "tier": "B",
+            "url": "https://www.bcorporation.net/en-us/find-a-b-corp/company/too-good-to-go-ap-s/"
+          }
+        ]
+      },
+      {
+        "criterionId": "climate",
+        "score": 88,
+        "confidence": 0.65,
+        "note": "Directly targets food waste, estimated to cause about 10% of human greenhouse-gas emissions; the platform has helped avoid an estimated 1.35 million tonnes of CO2e globally since 2016, and German data suggests each saved bag avoids roughly 2.5kg of CO2 on average. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Too Good To Go press",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.toogoodtogo.com/de/press/umfrage-foodwaste-klimakrise",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "price",
+        "score": 85,
+        "confidence": 0.65,
+        "note": "Surprise bags are sold at roughly one-third to one-half of the combined original value of the surplus food; a typical bag costs 3-5 euros. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "wien.ORF.at",
+            "year": 2026,
+            "tier": "B",
+            "url": "https://wien.orf.at/stories/3119601/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "reuse",
+        "score": 90,
+        "confidence": 0.65,
+        "note": "The entire model is redistributing food that businesses would otherwise discard, the clearest possible expression of reuse over waste; a downstream salvage rather than a preventative fix to overproduction. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Bundespreis Ecodesign",
+            "year": 2026,
+            "tier": "B",
+            "url": "https://www.bundespreis-ecodesign.de/de/ecodesign/best-practice/too-good-to-go",
+            "accessed": 2026
+          }
+        ]
+      }
+    ],
+    "summary": "Too Good To Go is a B Corp-certified marketplace that lets Vienna shops and restaurants sell surplus food cheaply instead of discarding it. It rescues existing waste rather than changing how food is produced, but at a low price and strong climate benefit per bag."
+  },
+  {
+    "id": "foodora",
+    "name": "foodora",
+    "category": "delivery-service",
+    "url": "https://www.foodora.at/",
+    "model": "App-based marketplace and courier fleet (bicycles, e-bikes, e-mopeds) delivering meals and groceries from restaurants and partner stores, including BILLA NOW, across Vienna.",
+    "vienna": {
+      "delivery": true,
+      "pickup": false,
+      "note": "Vienna-wide courier delivery; delivery fees roughly 2-6 euros per order plus an optional subscription (foodora Pro) to waive them above a minimum order value."
+    },
+    "ratings": [
+      {
+        "criterionId": "ownership",
+        "score": 20,
+        "confidence": 0.65,
+        "note": "Wholly owned by Delivery Hero SE. As of 2026, Delivery Hero itself is being acquired by Uber, with the Austrian foodora business carved out and sold separately to New York investment firm SSW Partners, which is itself expected to seek a longer-term buyer.",
+        "sources": [
+          {
+            "publisher": "brutkasten",
+            "year": 2026,
+            "tier": "B",
+            "url": "https://brutkasten.com/artikel/uber-kauft-delivery-hero-fuer-127-mrd-euro-foodora-oesterreich-geht-aber-an-anderen-kaeufer"
+          }
+        ]
+      },
+      {
+        "criterionId": "employees",
+        "score": 62,
+        "confidence": 0.6,
+        "note": "Riders are covered by Austria's sectoral collective agreement for bicycle couriers (minimum around 1,540 euros/month full-time, plus per-km and phone allowances) and are automatically insured with the ÖGK. foodora also documents concrete driver-education support: subsidised German courses and multi-hour traffic-safety training with Radvokaten at Vienna's RiderStation, including a paid bonus for attending. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Riders Austria (foodora rider guide)",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://sites.google.com/foodora.at/rider-guide/english/permanent-employees-faq/salary-taxes-insurance",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "climate",
+        "score": 45,
+        "confidence": 0.45,
+        "note": "Fleet mix includes classic bicycles, e-bikes, and e-mopeds; foodora publicly backed the City of Vienna's move to ban e-mopeds from bike paths, but the exact current split of low-emission versus e-moped deliveries in Vienna was not published. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "derStandard",
+            "year": 2026,
+            "tier": "B",
+            "url": "https://www.derstandard.at/story/3000000282807/essenszustellfirmen-unterstuetzen-aus-fuer-e-mopeds-auf-radwegen",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "price",
+        "score": 40,
+        "confidence": 0.55,
+        "note": "On-demand delivery adds a delivery fee (about 2-6 euros) plus a service fee on top of restaurant or store prices, or a monthly subscription (foodora Pro, 4-8 euros) to waive fees above a minimum order; consistently more expensive than shopping or eating in directly. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Linz Journal delivery comparison",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://linzjournal.at/genuss/linz-essen-lieferservice/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "regional",
+        "score": 50,
+        "confidence": 0.45,
+        "note": "Connects Vienna's own restaurants and convenience partners (including BILLA NOW branches) directly to nearby customers, keeping the transaction with a local storefront even though the platform itself is a multinational intermediary. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "foodora.at",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://www.foodora.at/",
+            "accessed": 2026
+          }
+        ]
+      }
+    ],
+    "summary": "foodora is Vienna's largest delivery marketplace, wholly owned by Delivery Hero and currently changing hands amid Uber's acquisition of its parent. Riders are covered by Austria's sectoral collective agreement and get documented safety and language-course support, giving clearer worker treatment than Wolt's contractor model, though the service itself is the most expensive way to get groceries or a meal."
+  },
+  {
+    "id": "wolt",
+    "name": "Wolt",
+    "category": "delivery-service",
+    "url": "https://explore.wolt.com/en/aut/couriers/vienna/part-time",
+    "model": "App-based marketplace connecting restaurants and stores to independent courier partners; couriers are self-employed contractors rather than employees.",
+    "vienna": {
+      "delivery": true,
+      "pickup": false,
+      "note": "Vienna-wide courier delivery; delivery fee from about 1.90 euros rising to 5.90 euros at peak times, plus an optional Wolt+ subscription."
+    },
+    "ratings": [
+      {
+        "criterionId": "ownership",
+        "score": 20,
+        "confidence": 0.75,
+        "note": "Wolt Enterprises Oy was fully acquired by DoorDash, Inc. (US) for 8 billion dollars in stock, a deal completed 31 May 2022; Wolt is a wholly owned subsidiary of a large publicly traded US company.",
+        "sources": [
+          {
+            "publisher": "Restaurant Business Online",
+            "year": 2022,
+            "tier": "B",
+            "url": "https://www.restaurantbusinessonline.com/technology/doordash-buy-european-delivery-service-wolt-8b"
+          }
+        ]
+      },
+      {
+        "criterionId": "employees",
+        "score": 38,
+        "confidence": 0.55,
+        "note": "Couriers work as independent contractors, not employees. Wolt was not party to Austria's 2021 sectoral collective agreement for bicycle couriers because it holds no delivery-service business licence, offering only free service-provider contracts instead. Wolt documents gear and accident/sick-pay support, but no equivalent driver-education program was found, and riders have publicly protested working conditions outside Wolt's Vienna headquarters.",
+        "sources": [
+          {
+            "publisher": "Digital Platform Observatory",
+            "year": 2021,
+            "tier": "A",
+            "url": "https://digitalplatformobservatory.org/national-developments/austrian-collective-agreement-for-couriers/"
+          }
+        ]
+      },
+      {
+        "criterionId": "climate",
+        "score": 48,
+        "confidence": 0.45,
+        "note": "Wolt's Vienna delivery fleet is reported as roughly half bicycles and half e-bikes with no cars in the standard courier fleet, comparable to or better than foodora's mixed fleet, which still includes e-mopeds. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "trendingtopics.eu",
+            "year": 2026,
+            "tier": "B",
+            "url": "https://www.trendingtopics.eu/e-moped-verbot-wien-diskussion/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "price",
+        "score": 40,
+        "confidence": 0.55,
+        "note": "Delivery fee starts around 1.90 euros and rises to 5.90 euros at peak times, plus an optional Wolt+ subscription (4-8 euros/month) to waive it above a minimum order; on top of the restaurant or store's own prices. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Linz Journal delivery comparison",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://linzjournal.at/genuss/linz-essen-lieferservice/",
+            "accessed": 2026
+          }
+        ]
+      },
+      {
+        "criterionId": "regional",
+        "score": 50,
+        "confidence": 0.45,
+        "note": "Connects local Vienna restaurants and shops directly to nearby customers, similar to foodora, though Wolt itself is a foreign-owned platform rather than a regional business. No publish or last-updated date is shown on this page; year reflects this research's access date (2026), not a confirmed publish date.",
+        "sources": [
+          {
+            "publisher": "Wolt",
+            "year": 2026,
+            "tier": "C",
+            "url": "https://explore.wolt.com/en/aut/couriers",
+            "accessed": 2026
+          }
+        ]
+      }
+    ],
+    "summary": "Wolt runs on independent-contractor couriers outside Austria's bicycle-courier collective agreement, with no documented education support and public rider protests over conditions, unlike foodora. Its fleet leans more toward bikes and e-bikes, and DoorDash owns it outright since 2022."
+  }
+]

@@ -1,0 +1,754 @@
+[
+  {
+    "id": "milk-1l",
+    "name": "Milk (1 l)",
+    "category": "dairy",
+    "offers": [
+      {
+        "providerId": "billa",
+        "priceEstimate": 1.80,
+        "note": "Ja! Natürlich organic 3.5% whole milk, price read directly on the fetched BILLA Online Shop product page (billa is used here for shop.billa.at prices, per the brief's own worked example; billa-click-collect is the same underlying shop channel).",
+        "orderUrl": "https://shop.billa.at/produkte/ja-natuerlich-vollmilch-laenger-frisch-35-00651606",
+        "sources": [
+          { "publisher": "BILLA Online Shop", "year": 2026, "tier": "C", "url": "https://shop.billa.at/produkte/ja-natuerlich-vollmilch-laenger-frisch-35-00651606", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "hofer",
+        "priceEstimate": 0.90,
+        "note": "Conventional (non-organic) H-Milch. hofer.at itself returned HTTP 403 to a direct fetch this session; this price is a search-engine summary of the hofer.at milk category page (regular price reported as 0.85 EUR/l), rounded to the nearest 0.10 per this dataset's rounding convention.",
+        "orderUrl": "https://www.hofer.at/de/sortiment/produktsortiment/kuehlung/milchprodukte/milch.html",
+        "sources": [
+          { "publisher": "HOFER", "year": 2026, "tier": "C", "url": "https://www.hofer.at/de/sortiment/produktsortiment/kuehlung/milchprodukte/milch.html", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "spar",
+        "priceEstimate": 1.70,
+        "note": "Estimate. No specific milk price page was fetched for SPAR/INTERSPAR this session; typical Vienna organic-milk price at REWE-tier pricing, comparable to the fetched BILLA figure above.",
+        "orderUrl": "https://www.interspar.at/shop/lebensmittel/",
+        "sources": [
+          { "publisher": "INTERSPAR Onlineshop", "year": 2026, "tier": "C", "url": "https://www.interspar.at/shop/lebensmittel/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "gurkerl",
+        "priceEstimate": 1.90,
+        "note": "Estimate. The Gurkerl.at homepage was fetched but shows no prices without browsing into a category; per providers.json, Gurkerl prices track REWE-tier supermarkets like BILLA, so this estimate sits slightly above the BILLA figure to reflect delivery-service positioning.",
+        "orderUrl": "https://www.gurkerl.at/",
+        "sources": [
+          { "publisher": "Gurkerl.at", "year": 2026, "tier": "C", "url": "https://www.gurkerl.at/", "accessed": 2026 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "butter-250g",
+    "name": "Butter (250 g)",
+    "category": "dairy",
+    "offers": [
+      {
+        "providerId": "billa",
+        "priceEstimate": 2.60,
+        "note": "Estimate; typical Vienna price for a branded butter (e.g. Ja! Natürlich or NÖM), no specific product price fetched this session.",
+        "orderUrl": "https://shop.billa.at/",
+        "sources": [
+          { "publisher": "BILLA Online Shop", "year": 2026, "tier": "C", "url": "https://shop.billa.at/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "hofer",
+        "priceEstimate": 1.90,
+        "note": "Estimate; Hofer's hard-discount private-label butter typically undercuts branded supermarket butter, consistent with the chain's discount positioning noted in providers.json.",
+        "orderUrl": "https://www.hofer.at/",
+        "sources": [
+          { "publisher": "HOFER", "year": 2026, "tier": "C", "url": "https://www.hofer.at/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "spar",
+        "priceEstimate": 2.50,
+        "note": "Estimate; typical Vienna price, no specific product page fetched.",
+        "orderUrl": "https://www.interspar.at/shop/lebensmittel/",
+        "sources": [
+          { "publisher": "INTERSPAR Onlineshop", "year": 2026, "tier": "C", "url": "https://www.interspar.at/shop/lebensmittel/", "accessed": 2026 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yogurt-natural-500g",
+    "name": "Natural Yogurt (500 g)",
+    "category": "dairy",
+    "offers": [
+      {
+        "providerId": "billa",
+        "priceEstimate": 1.40,
+        "note": "Estimate; typical Vienna price for a plain natural yogurt tub, no specific product page fetched this session.",
+        "orderUrl": "https://shop.billa.at/",
+        "sources": [
+          { "publisher": "BILLA Online Shop", "year": 2026, "tier": "C", "url": "https://shop.billa.at/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "hofer",
+        "priceEstimate": 0.90,
+        "note": "Estimate; Hofer's discount own-brand yogurt line typically undercuts branded supermarket products.",
+        "orderUrl": "https://www.hofer.at/",
+        "sources": [
+          { "publisher": "HOFER", "year": 2026, "tier": "C", "url": "https://www.hofer.at/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "spar",
+        "priceEstimate": 1.30,
+        "note": "Estimate; typical Vienna price, no specific product page fetched.",
+        "orderUrl": "https://www.interspar.at/shop/lebensmittel/",
+        "sources": [
+          { "publisher": "INTERSPAR Onlineshop", "year": 2026, "tier": "C", "url": "https://www.interspar.at/shop/lebensmittel/", "accessed": 2026 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bread-house-500g",
+    "name": "House Bread, Mischbrot (500 g)",
+    "category": "bread",
+    "offers": [
+      {
+        "providerId": "stroeck",
+        "priceEstimate": 2.60,
+        "note": "Estimate. The Ströck Mischbrot 500g product page was fetched directly this session and confirms the product exists (mixed rye/wheat household loaf) but displays no price without checkout; this figure is a typical Vienna bakery price for a 500g mixed loaf.",
+        "orderUrl": "https://stroeck.at/sortiment/mischbrot-500g/",
+        "sources": [
+          { "publisher": "Bäckerei Ströck", "year": 2026, "tier": "C", "url": "https://stroeck.at/sortiment/mischbrot-500g/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "billa",
+        "priceEstimate": 2.20,
+        "note": "Estimate; typical Vienna supermarket price for a 500g mixed loaf, no specific product page fetched this session.",
+        "orderUrl": "https://shop.billa.at/",
+        "sources": [
+          { "publisher": "BILLA Online Shop", "year": 2026, "tier": "C", "url": "https://shop.billa.at/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "hofer",
+        "priceEstimate": 1.60,
+        "note": "Estimate; Hofer's own-bakery bread is typically priced below branded supermarket and specialty-bakery loaves.",
+        "orderUrl": "https://www.hofer.at/",
+        "sources": [
+          { "publisher": "HOFER", "year": 2026, "tier": "C", "url": "https://www.hofer.at/", "accessed": 2026 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bread-rolls-5",
+    "name": "Bread Rolls, Semmeln (5 pieces)",
+    "category": "bread",
+    "offers": [
+      {
+        "providerId": "stroeck",
+        "priceEstimate": 3.00,
+        "note": "Estimate; typical Vienna bakery-chain price for 5 fresh white rolls, no specific product price fetched this session.",
+        "orderUrl": "https://stroeck.at/",
+        "sources": [
+          { "publisher": "Bäckerei Ströck", "year": 2026, "tier": "C", "url": "https://stroeck.at/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "billa",
+        "priceEstimate": 2.20,
+        "note": "Estimate; typical Vienna supermarket price for 5 rolls, no specific product page fetched.",
+        "orderUrl": "https://shop.billa.at/",
+        "sources": [
+          { "publisher": "BILLA Online Shop", "year": 2026, "tier": "C", "url": "https://shop.billa.at/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "hofer",
+        "priceEstimate": 1.50,
+        "note": "Estimate; Hofer's discount in-store bakery rolls typically undercut branded bakery-chain and supermarket prices.",
+        "orderUrl": "https://www.hofer.at/",
+        "sources": [
+          { "publisher": "HOFER", "year": 2026, "tier": "C", "url": "https://www.hofer.at/", "accessed": 2026 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tomatoes-1kg",
+    "name": "Tomatoes (1 kg)",
+    "category": "vegetables",
+    "offers": [
+      {
+        "providerId": "billa",
+        "priceEstimate": 2.50,
+        "note": "Estimate for a standard-line tomato (e.g. Clever budget tier). A search of shop.billa.at also surfaced a premium LGV Mini San Marzano listing at roughly 11.10 EUR/kg, which is not representative of a supermarket staple and was excluded; this figure reflects the budget/standard line instead.",
+        "orderUrl": "https://shop.billa.at/kategorie/tomaten-15666",
+        "sources": [
+          { "publisher": "BILLA Online Shop", "year": 2026, "tier": "C", "url": "https://shop.billa.at/kategorie/tomaten-15666", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "spar",
+        "priceEstimate": 2.40,
+        "note": "Estimate; typical Vienna price, no specific product page fetched this session.",
+        "orderUrl": "https://www.interspar.at/shop/lebensmittel/",
+        "sources": [
+          { "publisher": "INTERSPAR Onlineshop", "year": 2026, "tier": "C", "url": "https://www.interspar.at/shop/lebensmittel/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "hofer",
+        "priceEstimate": 1.80,
+        "note": "Estimate; Hofer's discount produce pricing typically undercuts full-service supermarkets.",
+        "orderUrl": "https://www.hofer.at/",
+        "sources": [
+          { "publisher": "HOFER", "year": 2026, "tier": "C", "url": "https://www.hofer.at/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "karmelitermarkt",
+        "priceEstimate": 2.20,
+        "note": "Estimate. A spot check reported by meinbezirk.at found a farmer's-stall price roughly comparable to the nearest supermarket (a yellow pepper at 1.50 EUR vs. 1.69 EUR at the nearest supermarket, not a clear discount); this tomato figure applies that same near-supermarket-parity finding rather than a fetched market price list. In-person market only, no online ordering.",
+        "orderUrl": null,
+        "sources": [
+          { "publisher": "meinbezirk.at", "year": 2026, "tier": "B", "url": "https://www.meinbezirk.at/wien/c-regionauten-community/hinter-den-kulissen-der-wiener-bauernmaerkte_a6062001", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "adamah",
+        "priceEstimate": 3.50,
+        "note": "Estimate, box-equivalent. Adamah sells a weekly assorted vegetable/fruit box rather than itemized per-kg pricing (the fetched BioKistl page shows no line-item prices; a search found the Familienkistl box at roughly 36 EUR, weight-billed +/-10%). This figure is a rough per-kg estimate reflecting the box's premium over supermarket produce, per providers.json's note that Adamah is 'somewhat more expensive than a regular supermarket shop'; treat as low-confidence.",
+        "orderUrl": "https://www.adamah.at/BioKistl",
+        "sources": [
+          { "publisher": "ADAMAH BioHof", "year": 2026, "tier": "C", "url": "https://www.adamah.at/BioKistl", "accessed": 2026 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "carrots-1kg",
+    "name": "Carrots (1 kg)",
+    "category": "vegetables",
+    "offers": [
+      {
+        "providerId": "billa",
+        "priceEstimate": 1.50,
+        "note": "Estimate; typical Vienna price for a standard-line carrot (e.g. Clever), no specific price fetched this session (a Clever Karotten listing was found on shop.billa.at but without a visible price in the search snippet).",
+        "orderUrl": "https://shop.billa.at/",
+        "sources": [
+          { "publisher": "BILLA Online Shop", "year": 2026, "tier": "C", "url": "https://shop.billa.at/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "spar",
+        "priceEstimate": 1.40,
+        "note": "Estimate; typical Vienna price, no specific product page fetched.",
+        "orderUrl": "https://www.interspar.at/shop/lebensmittel/",
+        "sources": [
+          { "publisher": "INTERSPAR Onlineshop", "year": 2026, "tier": "C", "url": "https://www.interspar.at/shop/lebensmittel/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "hofer",
+        "priceEstimate": 1.10,
+        "note": "Estimate; Hofer's discount produce pricing typically undercuts full-service supermarkets.",
+        "orderUrl": "https://www.hofer.at/",
+        "sources": [
+          { "publisher": "HOFER", "year": 2026, "tier": "C", "url": "https://www.hofer.at/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "karmelitermarkt",
+        "priceEstimate": 1.50,
+        "note": "Estimate, applying the same near-supermarket-price-parity finding reported by meinbezirk.at for this market's produce stalls. In-person market only, no online ordering.",
+        "orderUrl": null,
+        "sources": [
+          { "publisher": "meinbezirk.at", "year": 2026, "tier": "B", "url": "https://www.meinbezirk.at/wien/c-regionauten-community/hinter-den-kulissen-der-wiener-bauernmaerkte_a6062001", "accessed": 2026 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "potatoes-1kg",
+    "name": "Potatoes (1 kg)",
+    "category": "vegetables",
+    "offers": [
+      {
+        "providerId": "billa",
+        "priceEstimate": 1.50,
+        "note": "Price found via a search of the shop.billa.at Kartoffeln category page: 'Erdäpfel speckig aus Österreich' at 1.51 EUR/kg, rounded to the nearest 0.10.",
+        "orderUrl": "https://shop.billa.at/kategorie/kartoffeln-13759",
+        "sources": [
+          { "publisher": "BILLA Online Shop", "year": 2026, "tier": "C", "url": "https://shop.billa.at/kategorie/kartoffeln-13759", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "spar",
+        "priceEstimate": 1.40,
+        "note": "Estimate; typical Vienna price, no specific product page fetched.",
+        "orderUrl": "https://www.interspar.at/shop/lebensmittel/",
+        "sources": [
+          { "publisher": "INTERSPAR Onlineshop", "year": 2026, "tier": "C", "url": "https://www.interspar.at/shop/lebensmittel/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "hofer",
+        "priceEstimate": 1.10,
+        "note": "Estimate; Hofer's discount produce pricing typically undercuts the BILLA figure above.",
+        "orderUrl": "https://www.hofer.at/",
+        "sources": [
+          { "publisher": "HOFER", "year": 2026, "tier": "C", "url": "https://www.hofer.at/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "karmelitermarkt",
+        "priceEstimate": 1.60,
+        "note": "Estimate, applying the same near-supermarket-price-parity finding reported by meinbezirk.at for this market's produce stalls. In-person market only, no online ordering.",
+        "orderUrl": null,
+        "sources": [
+          { "publisher": "meinbezirk.at", "year": 2026, "tier": "B", "url": "https://www.meinbezirk.at/wien/c-regionauten-community/hinter-den-kulissen-der-wiener-bauernmaerkte_a6062001", "accessed": 2026 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "onions-1kg",
+    "name": "Onions (1 kg)",
+    "category": "vegetables",
+    "offers": [
+      {
+        "providerId": "billa",
+        "priceEstimate": 1.60,
+        "note": "Estimate; typical Vienna price, no specific product page fetched this session.",
+        "orderUrl": "https://shop.billa.at/",
+        "sources": [
+          { "publisher": "BILLA Online Shop", "year": 2026, "tier": "C", "url": "https://shop.billa.at/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "spar",
+        "priceEstimate": 1.50,
+        "note": "Estimate; typical Vienna price, no specific product page fetched.",
+        "orderUrl": "https://www.interspar.at/shop/lebensmittel/",
+        "sources": [
+          { "publisher": "INTERSPAR Onlineshop", "year": 2026, "tier": "C", "url": "https://www.interspar.at/shop/lebensmittel/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "hofer",
+        "priceEstimate": 1.20,
+        "note": "Estimate; Hofer's discount produce pricing typically undercuts full-service supermarkets.",
+        "orderUrl": "https://www.hofer.at/",
+        "sources": [
+          { "publisher": "HOFER", "year": 2026, "tier": "C", "url": "https://www.hofer.at/", "accessed": 2026 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apples-1kg",
+    "name": "Apples (1 kg)",
+    "category": "fruit",
+    "offers": [
+      {
+        "providerId": "billa",
+        "priceEstimate": 2.00,
+        "note": "Estimate; typical Vienna price for a standard Austrian-origin apple variety, no specific product page fetched this session.",
+        "orderUrl": "https://shop.billa.at/",
+        "sources": [
+          { "publisher": "BILLA Online Shop", "year": 2026, "tier": "C", "url": "https://shop.billa.at/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "hofer",
+        "priceEstimate": 1.90,
+        "note": "A search of hofer.at/marktguru.at listings found a range of 1.28-2.56 EUR/kg for Austrian Class I apples across the year (offer pricing fluctuates); this figure uses the rounded midpoint of that range as a non-promotional reference price.",
+        "orderUrl": "https://www.hofer.at/",
+        "sources": [
+          { "publisher": "HOFER", "year": 2026, "tier": "C", "url": "https://www.hofer.at/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "spar",
+        "priceEstimate": 1.90,
+        "note": "Estimate; typical Vienna price, no specific product page fetched.",
+        "orderUrl": "https://www.interspar.at/shop/lebensmittel/",
+        "sources": [
+          { "publisher": "INTERSPAR Onlineshop", "year": 2026, "tier": "C", "url": "https://www.interspar.at/shop/lebensmittel/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "karmelitermarkt",
+        "priceEstimate": 2.00,
+        "note": "Estimate, applying the same near-supermarket-price-parity finding reported by meinbezirk.at for this market's produce stalls. In-person market only, no online ordering.",
+        "orderUrl": null,
+        "sources": [
+          { "publisher": "meinbezirk.at", "year": 2026, "tier": "B", "url": "https://www.meinbezirk.at/wien/c-regionauten-community/hinter-den-kulissen-der-wiener-bauernmaerkte_a6062001", "accessed": 2026 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bananas-1kg",
+    "name": "Bananas (1 kg)",
+    "category": "fruit",
+    "offers": [
+      {
+        "providerId": "spar",
+        "priceEstimate": 2.20,
+        "note": "Price found via a search of the interspar.at bananas category page: 'SPAR Bananen gelb per kg' at 2.19 EUR/kg, rounded to the nearest 0.10.",
+        "orderUrl": "https://www.interspar.at/shop/lebensmittel/obst-gemuese/frischobst/bananen/c/F1-2-6/",
+        "sources": [
+          { "publisher": "INTERSPAR Onlineshop", "year": 2026, "tier": "C", "url": "https://www.interspar.at/shop/lebensmittel/obst-gemuese/frischobst/bananen/c/F1-2-6/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "billa",
+        "priceEstimate": 2.10,
+        "note": "Estimate; typical Vienna price close to the fetched SPAR figure above, no specific product page fetched this session.",
+        "orderUrl": "https://shop.billa.at/",
+        "sources": [
+          { "publisher": "BILLA Online Shop", "year": 2026, "tier": "C", "url": "https://shop.billa.at/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "hofer",
+        "priceEstimate": 1.60,
+        "note": "Estimate; Hofer's discount produce pricing typically undercuts full-service supermarkets.",
+        "orderUrl": "https://www.hofer.at/",
+        "sources": [
+          { "publisher": "HOFER", "year": 2026, "tier": "C", "url": "https://www.hofer.at/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "gurkerl",
+        "priceEstimate": 2.30,
+        "note": "Estimate; Gurkerl prices track REWE-tier supermarkets per providers.json, positioned slightly above the fetched SPAR figure.",
+        "orderUrl": "https://www.gurkerl.at/",
+        "sources": [
+          { "publisher": "Gurkerl.at", "year": 2026, "tier": "C", "url": "https://www.gurkerl.at/", "accessed": 2026 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rice-1kg",
+    "name": "Round-grain Rice (1 kg)",
+    "category": "grains",
+    "offers": [
+      {
+        "providerId": "billa",
+        "priceEstimate": 2.20,
+        "note": "Estimate. A shop.billa.at Rundkornreis listing was found via search but without a visible price in the snippet; this is a typical Vienna price for a standard-line 1kg rice.",
+        "orderUrl": "https://shop.billa.at/",
+        "sources": [
+          { "publisher": "BILLA Online Shop", "year": 2026, "tier": "C", "url": "https://shop.billa.at/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "spar",
+        "priceEstimate": 2.10,
+        "note": "Estimate; typical Vienna price, no specific product page fetched.",
+        "orderUrl": "https://www.interspar.at/shop/lebensmittel/",
+        "sources": [
+          { "publisher": "INTERSPAR Onlineshop", "year": 2026, "tier": "C", "url": "https://www.interspar.at/shop/lebensmittel/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "hofer",
+        "priceEstimate": 1.50,
+        "note": "Estimate; Hofer's discount own-brand grain products typically undercut branded supermarket products.",
+        "orderUrl": "https://www.hofer.at/",
+        "sources": [
+          { "publisher": "HOFER", "year": 2026, "tier": "C", "url": "https://www.hofer.at/", "accessed": 2026 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pasta-500g",
+    "name": "Pasta (500 g)",
+    "category": "grains",
+    "offers": [
+      {
+        "providerId": "billa",
+        "priceEstimate": 1.30,
+        "note": "Estimate; typical Vienna price for a standard-line dried pasta, no specific product page fetched this session.",
+        "orderUrl": "https://shop.billa.at/",
+        "sources": [
+          { "publisher": "BILLA Online Shop", "year": 2026, "tier": "C", "url": "https://shop.billa.at/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "spar",
+        "priceEstimate": 1.20,
+        "note": "Estimate; typical Vienna price, no specific product page fetched.",
+        "orderUrl": "https://www.interspar.at/shop/lebensmittel/",
+        "sources": [
+          { "publisher": "INTERSPAR Onlineshop", "year": 2026, "tier": "C", "url": "https://www.interspar.at/shop/lebensmittel/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "hofer",
+        "priceEstimate": 0.80,
+        "note": "Estimate; Hofer's discount own-brand pasta typically undercuts branded supermarket products.",
+        "orderUrl": "https://www.hofer.at/",
+        "sources": [
+          { "publisher": "HOFER", "year": 2026, "tier": "C", "url": "https://www.hofer.at/", "accessed": 2026 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oats-500g",
+    "name": "Rolled Oats (500 g)",
+    "category": "grains",
+    "offers": [
+      {
+        "providerId": "billa",
+        "priceEstimate": 3.00,
+        "note": "A search of the shop.billa.at Haferflocken category surfaced a 'Free' branded (gluten-free) oat-flake line at 2.99 EUR/500g, rounded to the nearest 0.10; this is a specific brand line rather than the cheapest standard-line oats, so treat as an upper-range reference.",
+        "orderUrl": "https://shop.billa.at/kategorie/haferflocken-15018",
+        "sources": [
+          { "publisher": "BILLA Online Shop", "year": 2026, "tier": "C", "url": "https://shop.billa.at/kategorie/haferflocken-15018", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "spar",
+        "priceEstimate": 1.90,
+        "note": "Estimate for a standard-line (non-gluten-free) rolled oats, typical Vienna price.",
+        "orderUrl": "https://www.interspar.at/shop/lebensmittel/",
+        "sources": [
+          { "publisher": "INTERSPAR Onlineshop", "year": 2026, "tier": "C", "url": "https://www.interspar.at/shop/lebensmittel/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "hofer",
+        "priceEstimate": 1.30,
+        "note": "Estimate; Hofer's discount own-brand oats typically undercut branded supermarket products.",
+        "orderUrl": "https://www.hofer.at/",
+        "sources": [
+          { "publisher": "HOFER", "year": 2026, "tier": "C", "url": "https://www.hofer.at/", "accessed": 2026 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lentils-500g",
+    "name": "Dried Lentils (500 g)",
+    "category": "legumes",
+    "offers": [
+      {
+        "providerId": "billa",
+        "priceEstimate": 2.20,
+        "note": "Estimate; typical Vienna price for standard-line dried lentils, no specific product page fetched this session.",
+        "orderUrl": "https://shop.billa.at/",
+        "sources": [
+          { "publisher": "BILLA Online Shop", "year": 2026, "tier": "C", "url": "https://shop.billa.at/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "spar",
+        "priceEstimate": 2.00,
+        "note": "Estimate; typical Vienna price, no specific product page fetched.",
+        "orderUrl": "https://www.interspar.at/shop/lebensmittel/",
+        "sources": [
+          { "publisher": "INTERSPAR Onlineshop", "year": 2026, "tier": "C", "url": "https://www.interspar.at/shop/lebensmittel/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "hofer",
+        "priceEstimate": 1.50,
+        "note": "Estimate; Hofer's discount own-brand legumes typically undercut branded supermarket products.",
+        "orderUrl": "https://www.hofer.at/",
+        "sources": [
+          { "publisher": "HOFER", "year": 2026, "tier": "C", "url": "https://www.hofer.at/", "accessed": 2026 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chickpeas-400g",
+    "name": "Chickpeas, canned (400 g)",
+    "category": "legumes",
+    "offers": [
+      {
+        "providerId": "billa",
+        "priceEstimate": 1.20,
+        "note": "Estimate; typical Vienna price for a standard-line canned chickpeas, no specific product page fetched this session.",
+        "orderUrl": "https://shop.billa.at/",
+        "sources": [
+          { "publisher": "BILLA Online Shop", "year": 2026, "tier": "C", "url": "https://shop.billa.at/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "spar",
+        "priceEstimate": 1.10,
+        "note": "Estimate; typical Vienna price, no specific product page fetched.",
+        "orderUrl": "https://www.interspar.at/shop/lebensmittel/",
+        "sources": [
+          { "publisher": "INTERSPAR Onlineshop", "year": 2026, "tier": "C", "url": "https://www.interspar.at/shop/lebensmittel/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "hofer",
+        "priceEstimate": 0.80,
+        "note": "Estimate; Hofer's discount own-brand canned legumes typically undercut branded supermarket products.",
+        "orderUrl": "https://www.hofer.at/",
+        "sources": [
+          { "publisher": "HOFER", "year": 2026, "tier": "C", "url": "https://www.hofer.at/", "accessed": 2026 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eggs-10",
+    "name": "Organic Eggs (10 pack)",
+    "category": "eggs",
+    "offers": [
+      {
+        "providerId": "billa",
+        "priceEstimate": 4.80,
+        "note": "Price found via a search of the shop.billa.at product listing: 'Ja! Natürlich Bio Eier M' (10 pack) at 4.75 EUR, rounded to the nearest 0.10.",
+        "orderUrl": "https://shop.billa.at/produkte/ja-natuerlich-bio-eier-m-00820829",
+        "sources": [
+          { "publisher": "BILLA Online Shop", "year": 2026, "tier": "C", "url": "https://shop.billa.at/produkte/ja-natuerlich-bio-eier-m-00820829", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "spar",
+        "priceEstimate": 4.50,
+        "note": "Estimate for an organic own-brand 10-pack (e.g. SPAR Natur*pur), typical Vienna price close to the fetched BILLA figure above.",
+        "orderUrl": "https://www.interspar.at/shop/lebensmittel/",
+        "sources": [
+          { "publisher": "INTERSPAR Onlineshop", "year": 2026, "tier": "C", "url": "https://www.interspar.at/shop/lebensmittel/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "hofer",
+        "priceEstimate": 3.20,
+        "note": "Estimate for Hofer's 'Zurück zum Ursprung' organic 10-pack, typically priced below full-service supermarkets per the chain's discount positioning.",
+        "orderUrl": "https://www.hofer.at/",
+        "sources": [
+          { "publisher": "HOFER", "year": 2026, "tier": "C", "url": "https://www.hofer.at/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "gurkerl",
+        "priceEstimate": 4.90,
+        "note": "Estimate; Gurkerl prices track REWE-tier supermarkets per providers.json, positioned close to the fetched BILLA figure above.",
+        "orderUrl": "https://www.gurkerl.at/",
+        "sources": [
+          { "publisher": "Gurkerl.at", "year": 2026, "tier": "C", "url": "https://www.gurkerl.at/", "accessed": 2026 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "olive-oil-500ml",
+    "name": "Olive Oil (500 ml)",
+    "category": "oils",
+    "offers": [
+      {
+        "providerId": "billa",
+        "priceEstimate": 5.50,
+        "note": "Estimate; typical Vienna price for a standard extra-virgin olive oil, no specific product page fetched this session.",
+        "orderUrl": "https://shop.billa.at/",
+        "sources": [
+          { "publisher": "BILLA Online Shop", "year": 2026, "tier": "C", "url": "https://shop.billa.at/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "spar",
+        "priceEstimate": 5.20,
+        "note": "Estimate; typical Vienna price, no specific product page fetched.",
+        "orderUrl": "https://www.interspar.at/shop/lebensmittel/",
+        "sources": [
+          { "publisher": "INTERSPAR Onlineshop", "year": 2026, "tier": "C", "url": "https://www.interspar.at/shop/lebensmittel/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "hofer",
+        "priceEstimate": 3.90,
+        "note": "Estimate; Hofer's discount own-brand olive oil typically undercuts branded supermarket products.",
+        "orderUrl": "https://www.hofer.at/",
+        "sources": [
+          { "publisher": "HOFER", "year": 2026, "tier": "C", "url": "https://www.hofer.at/", "accessed": 2026 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sunflower-oil-1l",
+    "name": "Sunflower Oil (1 l)",
+    "category": "oils",
+    "offers": [
+      {
+        "providerId": "billa",
+        "priceEstimate": 2.60,
+        "note": "Estimate; typical Vienna price for a standard sunflower oil, no specific product page fetched this session.",
+        "orderUrl": "https://shop.billa.at/",
+        "sources": [
+          { "publisher": "BILLA Online Shop", "year": 2026, "tier": "C", "url": "https://shop.billa.at/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "spar",
+        "priceEstimate": 2.40,
+        "note": "Estimate; typical Vienna price, no specific product page fetched.",
+        "orderUrl": "https://www.interspar.at/shop/lebensmittel/",
+        "sources": [
+          { "publisher": "INTERSPAR Onlineshop", "year": 2026, "tier": "C", "url": "https://www.interspar.at/shop/lebensmittel/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "hofer",
+        "priceEstimate": 1.90,
+        "note": "Estimate; Hofer's discount own-brand sunflower oil typically undercuts branded supermarket products.",
+        "orderUrl": "https://www.hofer.at/",
+        "sources": [
+          { "publisher": "HOFER", "year": 2026, "tier": "C", "url": "https://www.hofer.at/", "accessed": 2026 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mineral-water-1-5l",
+    "name": "Mineral Water (1.5 l)",
+    "category": "drinks",
+    "offers": [
+      {
+        "providerId": "billa",
+        "priceEstimate": 0.90,
+        "note": "Estimate; typical Vienna price for a standard-line still or sparkling mineral water, no specific product page fetched this session.",
+        "orderUrl": "https://shop.billa.at/",
+        "sources": [
+          { "publisher": "BILLA Online Shop", "year": 2026, "tier": "C", "url": "https://shop.billa.at/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "spar",
+        "priceEstimate": 0.80,
+        "note": "Estimate; typical Vienna price, no specific product page fetched.",
+        "orderUrl": "https://www.interspar.at/shop/lebensmittel/",
+        "sources": [
+          { "publisher": "INTERSPAR Onlineshop", "year": 2026, "tier": "C", "url": "https://www.interspar.at/shop/lebensmittel/", "accessed": 2026 }
+        ]
+      },
+      {
+        "providerId": "hofer",
+        "priceEstimate": 0.60,
+        "note": "Estimate; Hofer's discount own-brand mineral water typically undercuts branded supermarket products.",
+        "orderUrl": "https://www.hofer.at/",
+        "sources": [
+          { "publisher": "HOFER", "year": 2026, "tier": "C", "url": "https://www.hofer.at/", "accessed": 2026 }
+        ]
+      }
+    ]
+  }
+]
